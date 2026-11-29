@@ -296,7 +296,43 @@ def fresh_enough(venue, checkin, today):
     return age < (1 if (checkin - today).days <= 21 else 3)
 
 
+def night_events(venue, checkin):
+    """その夜に泊まる理由になったイベントの名前（前の夜から最終日の夜まで）。来年、同じイベントの去年の料金と比べるため。"""
+    slug = venue.get("hotel_area") or venue["slug"]
+    names = []
+    for v in [venue] + [x for x in venues() if x.get("hotel_area") == slug]:
+        for e in (read_json(DATA / "events" / f"{v['slug']}.json", {}) or {}).get("events", []):
+            try:
+                start, end = date.fromisoformat(e["start"]), date.fromisoformat(e.get("end") or e["start"])
+            except (KeyError, ValueError):
+                continue
+            if start - timedelta(days=1) <= checkin <= end and e.get("name") and e["name"] not in names:
+                names.append(e["name"])
+    return names
+
+
+def history_entry(venue, by_people, old):
+    """料金の記録の1行。空室の数と最安値に、中央値・歩いて行ける宿の空き・前に調べたときから空き直した宿と値下がりした宿を足す（11/30〜）。
+    空き直し・値下がりは来年の空き通知、中央値と歩ける宿の空きは「何日前から上がるか」の分析に使う。"""
+    near = {str(h["hotelNo"]) for h in (read_json(DATA / "hotels" / f"{venue['slug']}.json", {}) or {}).get("hotels", [])
+            if h.get("distance_m", 9e9) <= 1000}
+    row = {}
+    for n, v in by_people.items():
+        prices = sorted(o["per_person"] for o in v.values())
+        row[f"open{n}"] = len(v)
+        row[f"min{n}"] = prices[0] if prices else None
+        row[f"med{n}"] = prices[len(prices) // 2] if prices else None
+        row[f"near{n}"] = len(set(v) & near)
+        prev = (old or {}).get("by_people", {}).get(n)
+        if prev is not None:
+            row[f"back{n}"] = sorted(k for k in v if k not in prev)
+            row[f"drop{n}"] = {k: [prev[k]["per_person"], o["per_person"]] for k, o in v.items()
+                               if k in prev and o["per_person"] < prev[k]["per_person"]}
+    return row
+
+
 def fetch_date(venue, checkin):
+    old = read_json(DATA / "vacancy" / venue["slug"] / f"{checkin.isoformat()}.json")
     by_people = {}
     for n in venue.get("people", PEOPLE):
         by_people[str(n)] = fetch_vacancy_day(venue, checkin, n)
@@ -307,9 +343,10 @@ def fetch_date(venue, checkin):
     hist = read_json(hist_path, {"checkin": checkin.isoformat(), "log": []})
     today = date.today().isoformat()
     hist["log"] = [x for x in hist["log"] if x["checked"] != today]
-    hist["log"].append({"checked": today, **{
-        f"open{n}": len(v) for n, v in by_people.items()}, **{
-        f"min{n}": min((o["per_person"] for o in v.values()), default=None) for n, v in by_people.items()}})
+    names = night_events(venue, checkin)
+    if names:
+        hist["events"] = names
+    hist["log"].append({"checked": today, **history_entry(venue, by_people, old)})
     write_json(hist_path, hist)
     print(f"  {checkin}: 空室あり " + " ".join(f"{n}人{len(v)}軒" for n, v in by_people.items()))
 
