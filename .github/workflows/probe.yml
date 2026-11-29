@@ -1,5 +1,6 @@
 name: 会場サイトの下調べ
 
+# gsc-check ブランチだけ。Search Consoleの日ごとの数字をページ・キーワード別に取る。mainには入れない。
 on:
   workflow_dispatch:
 
@@ -9,16 +10,18 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Tokyo
+      GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests
-      - run: if grep -q "^render:" scripts/probe_urls.txt; then pip install -q playwright==1.48.0 && python -m playwright install --with-deps chromium > /dev/null 2>&1; fi
-      - run: mkdir -p data/probe && python scripts/probe.py | tee data/probe/result.txt
+      - run: pip install -q -r requirements.txt google-auth==2.35.0
+      - run: cd scripts && python -u gsc_check.py
       - run: |
           git config user.name "chikayado-bot"
           git config user.email "chikayado-bot@users.noreply.github.com"
-          git add data/probe
-          git commit -qm "会場サイトの下調べ [skip ci]" && git pull --rebase -q && git push
+          git add data/probe && git commit -qm "Search Consoleの確かめ [skip ci]" && git push
