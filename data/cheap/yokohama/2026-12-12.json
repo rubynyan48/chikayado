@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-04",
  "checkin": "2026-12-12",
  "hotels": [
   {
@@ -45,20 +45,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172107&f_syu=1mirai&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "28778",
-   "name": "ビジネスホテルときわ<神奈川県>",
-   "lat": 35.50687879,
-   "lng": 139.6795942,
-   "station": "京急鶴見",
-   "review_avg": 3.96,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28778/28778.jpg",
-   "price": 7260,
-   "room": "コンパクトな禁煙和室(4.5畳) バス・トイレ共用",
-   "plan": "コンパクトな禁煙和室(4.5畳) バス・トイレ共用",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=28778&f_syu=kk&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5724519"
-  },
-  {
    "hotelNo": "179215",
    "name": "シンプルホテル共栄",
    "lat": 35.4388276,
@@ -67,10 +53,24 @@
    "review_avg": 4.03,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/179215/179215.jpg",
    "price": 8000,
-   "room": "素泊まりツインルーム",
+   "room": "素泊まり・二段ベッド",
    "plan": "",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179215&f_syu=kyoei3t&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179215&f_syu=kyoei2w&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
+   "hotelNo": "167844",
+   "name": "global cabin横浜中華街(ドーミーインチェーン)",
+   "lat": 35.44212910409274,
+   "lng": 139.64532134569004,
+   "station": "",
+   "review_avg": 4.39,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167844/167844.jpg",
+   "price": 8070,
+   "room": "【男性専用】カプセル《上段》",
+   "plan": "【5%OFF】【楽天スーパーSALE】global cabin スマートステイプラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167844&f_syu=upcapsule&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6678490"
   },
   {
    "hotelNo": "49253",
@@ -101,32 +101,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=129909&f_syu=s-1&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5816968"
   },
   {
-   "hotelNo": "167844",
-   "name": "global cabin横浜中華街(ドーミーインチェーン)",
-   "lat": 35.44212910409274,
-   "lng": 139.64532134569004,
-   "station": "",
-   "review_avg": 4.39,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167844/167844.jpg",
-   "price": 11400,
-   "room": "【男性専用】カプセル《上段》",
-   "plan": "【5%OFF】【楽天スーパーSALE】global cabin スマートステイプラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167844&f_syu=upcapsule&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6678490"
-  },
-  {
-   "hotelNo": "188098",
-   "name": "Tabist MAYUDAMA CABIN",
-   "lat": 35.4421566,
-   "lng": 139.6364219,
-   "station": "関内",
-   "review_avg": 3.8,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188098/188098.jpg",
-   "price": 12160,
-   "room": "【禁煙】ベーシック男性専用",
-   "plan": "【楽天スーパーSALE】【男性専用】素泊まり(通年)",
+   "hotelNo": "28778",
+   "name": "ビジネスホテルときわ<神奈川県>",
+   "lat": 35.50687879,
+   "lng": 139.6795942,
+   "station": "京急鶴見",
+   "review_avg": 3.96,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28778/28778.jpg",
+   "price": 10340,
+   "room": "和室8畳(バス・トイレ付)(喫煙)",
+   "plan": "朝食付きのプランです。朝6時30分から8時10分までご用意しております。【首都圏おすすめ】",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188098&f_syu=menbasic&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680143"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=28778&f_syu=w4&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2418832"
   },
   {
    "hotelNo": "160802",
@@ -171,18 +157,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=168572&f_syu=oobaco34pp&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5184338"
   },
   {
-   "hotelNo": "50200",
-   "name": "横浜みなとみらい 万葉倶楽部",
-   "lat": 35.45596395,
-   "lng": 139.638233,
-   "station": "みなとみらい",
-   "review_avg": 4.3,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/50200/50200.jpg",
-   "price": 13328,
-   "room": "カプセルキャビン/男性限定",
-   "plan": "【楽天スーパーSALE】【横浜で温泉付きSTAY】本物の天然温泉で癒される!朝食付きプラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=50200&f_syu=cb&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6654552"
+   "hotelNo": "188098",
+   "name": "Tabist MAYUDAMA CABIN",
+   "lat": 35.4421566,
+   "lng": 139.6364219,
+   "station": "関内",
+   "review_avg": 3.8,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188098/188098.jpg",
+   "price": 13490,
+   "room": "【禁煙】プレミアム男性専用",
+   "plan": "【楽天スーパーSALE】【男性専用】素泊まり(通年)",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188098&f_syu=menpremium&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680143"
   },
   {
    "hotelNo": "172759",
@@ -208,9 +194,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/183595/183595.jpg",
    "price": 15000,
    "room": "朝はゆっくり11時チェックアウト 共用ドミトリー ベッド",
-   "plan": "★☆素泊まりプラン★☆『元町・中華街駅』から徒歩2分!事前決済限定でお得料金",
+   "plan": "",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=183595&f_syu=123&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5498497"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=183595&f_syu=123&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "9582",
@@ -227,20 +213,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=9582&f_syu=sgla&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4598398"
   },
   {
-   "hotelNo": "7995",
-   "name": "青葉台フォーラム",
-   "lat": 35.54150668,
-   "lng": 139.5169871,
-   "station": "青葉台",
-   "review_avg": 4.28,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/7995/7995.jpg",
-   "price": 15800,
-   "room": "【全室禁煙】スタンダードツイン",
-   "plan": "◆快適♪素泊まりプラン ※予約時確認事項あり",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=7995&f_syu=tan&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5677135"
-  },
-  {
    "hotelNo": "197789",
    "name": "Retrospect Stay Yokohama",
    "lat": 35.4441993,
@@ -248,11 +220,39 @@
    "station": "元町・中華街",
    "review_avg": 3.6,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/197789/197789.jpg",
-   "price": 19063,
+   "price": 16825,
    "room": "4名部屋:友人同士・コスパ向け(3階/4階)/二段ベッド2",
    "plan": "【20%OFF】返金不可でお得にご宿泊いただける、事前決済限定の特別プランです!",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197789&f_syu=retro4f&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6409201"
+  },
+  {
+   "hotelNo": "31476",
+   "name": "フレックステイイン桜木町",
+   "lat": 35.44968384,
+   "lng": 139.6283814,
+   "station": "桜木町",
+   "review_avg": 3.74,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/31476/31476.jpg",
+   "price": 17900,
+   "room": "◆【禁煙】スタンダードシングル 10平米◆",
+   "plan": "【ベストレート/素泊まり】 みなとみらい地区も徒歩圏内♪パシフィコ横浜まで徒歩20分。直前予約に!",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=31476&f_syu=ssn&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3384853"
+  },
+  {
+   "hotelNo": "1429",
+   "name": "新横浜フジビューホテル スパ&レジデンス",
+   "lat": 35.50733812,
+   "lng": 139.6146469,
+   "station": "新横浜",
+   "review_avg": 3.82,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1429/1429.jpg",
+   "price": 18000,
+   "room": "ダブルルーム 禁煙DAタイプ",
+   "plan": "ベーシック 素泊りプラン",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=1429&f_syu=dap&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2852531"
   },
   {
    "hotelNo": "187259",
@@ -311,6 +311,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=184859&f_syu=002&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5688276"
   },
   {
+   "hotelNo": "68268",
+   "name": "ホテルルートインGrand横浜馬車道",
+   "lat": 35.44874528,
+   "lng": 139.6369112,
+   "station": "関内",
+   "review_avg": 4.14,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/68268/68268.jpg",
+   "price": 20900,
+   "room": "【禁煙】シングルルーム",
+   "plan": "【当館人気!】楽天オンラインカード決済限定プラン♪【朝食付&大浴場完備&無料Wifi】",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=68268&f_syu=ns&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5894147"
+  },
+  {
    "hotelNo": "67251",
    "name": "横浜タウンホテル",
    "lat": 35.44439007,
@@ -323,34 +337,6 @@
    "plan": "【禁煙】22時〜イン14時アウトS★洗濯無料★当日荷物預かり★シャンプーバー★VOD無料★子供不可",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=67251&f_syu=kinen2&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=298306"
-  },
-  {
-   "hotelNo": "199071",
-   "name": "THE DAY HOTEL ShinYokohama",
-   "lat": 35.5088925,
-   "lng": 139.613783,
-   "station": "新横浜",
-   "review_avg": 3.81,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/199071/199071.jpg",
-   "price": 20995,
-   "room": "【喫煙】ダブル",
-   "plan": "【楽天スーパーSALE】【素泊】新横浜駅から徒歩5分!ビジネス・イベントの拠点に最適なシンプルステイ",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199071&f_syu=doublesmk&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680137"
-  },
-  {
-   "hotelNo": "31476",
-   "name": "フレックステイイン桜木町",
-   "lat": 35.44968384,
-   "lng": 139.6283814,
-   "station": "桜木町",
-   "review_avg": 3.74,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/31476/31476.jpg",
-   "price": 21000,
-   "room": "●【喫煙】スタンダードセミダブル 12平米●",
-   "plan": "【ベストレート/素泊まり】 みなとみらい地区も徒歩圏内♪パシフィコ横浜まで徒歩20分。直前予約に!",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=31476&f_syu=sws&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3384853"
   },
   {
    "hotelNo": "188224",
@@ -381,32 +367,32 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=18980&f_syu=01&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4661881"
   },
   {
-   "hotelNo": "50196",
-   "name": "ホテルマイステイズ横浜",
-   "lat": 35.43892657,
-   "lng": 139.6228767,
-   "station": "黄金町",
-   "review_avg": 4.02,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/50196/50196.jpg",
-   "price": 21900,
-   "room": "《喫煙》 スタンダード・ダブル/13平米",
-   "plan": "【ベストレート/素泊まり】スタンダード宿泊プラン",
+   "hotelNo": "199071",
+   "name": "THE DAY HOTEL ShinYokohama",
+   "lat": 35.5088925,
+   "lng": 139.613783,
+   "station": "新横浜",
+   "review_avg": 3.81,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/199071/199071.jpg",
+   "price": 21185,
+   "room": "【喫煙】ダブル",
+   "plan": "【楽天スーパーSALE】【素泊】新横浜駅から徒歩5分!ビジネス・イベントの拠点に最適なシンプルステイ",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=50196&f_syu=rndbls&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3570414"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199071&f_syu=doublesmk&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680137"
   },
   {
-   "hotelNo": "68268",
-   "name": "ホテルルートインGrand横浜馬車道",
-   "lat": 35.44874528,
-   "lng": 139.6369112,
-   "station": "関内",
-   "review_avg": 4.14,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/68268/68268.jpg",
-   "price": 21900,
-   "room": "【禁煙】シングルルーム",
-   "plan": "【早期得割】早割10日前プラン〜素泊まり(朝食なし)〜",
+   "hotelNo": "202859",
+   "name": "ザ ノット 横浜",
+   "lat": 35.4649582,
+   "lng": 139.6175181,
+   "station": "横浜",
+   "review_avg": null,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202859/202859.jpg",
+   "price": 21840,
+   "room": "ダブル 禁煙",
+   "plan": "☆リニューアルオープン☆ 期間限定の開業記念THE KNOTステイ(素泊まり)",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=68268&f_syu=ns&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6496695"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202859&f_syu=d&f_hi1=2026-12-12&f_hi2=2026-12-13&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6666059"
   }
  ]
 }

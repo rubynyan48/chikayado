@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01",
+ "checked": "2026-12-04",
  "checkin": "2027-01-06",
  "hotels": [
   {
@@ -26,9 +26,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/135947/135947.jpg",
    "price": 2900,
    "room": "シングルルーム",
-   "plan": "「事前カード決済限定」自分で用意 素泊まりプラン",
+   "plan": "自分で用意 素泊まりプラン",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135947&f_syu=s&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2733641"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135947&f_syu=s&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2538193"
   },
   {
    "hotelNo": "111221",
@@ -43,20 +43,6 @@
    "plan": "",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=111221&f_syu=miyako&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
-  },
-  {
-   "hotelNo": "188098",
-   "name": "Tabist MAYUDAMA CABIN",
-   "lat": 35.4421566,
-   "lng": 139.6364219,
-   "station": "関内",
-   "review_avg": 3.8,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188098/188098.jpg",
-   "price": 3325,
-   "room": "【禁煙】ベーシック男性専用",
-   "plan": "【楽天スーパーSALE】【男性専用】素泊まり(通年)",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188098&f_syu=menbasic&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680143"
   },
   {
    "hotelNo": "153313",
@@ -85,6 +71,20 @@
    "plan": "",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=70982&f_syu=b-single&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
+   "hotelNo": "188098",
+   "name": "Tabist MAYUDAMA CABIN",
+   "lat": 35.4421566,
+   "lng": 139.6364219,
+   "station": "関内",
+   "review_avg": 3.8,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188098/188098.jpg",
+   "price": 3515,
+   "room": "【禁煙】ベーシック男性専用",
+   "plan": "【楽天スーパーSALE】【男性専用】素泊まり(通年)",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188098&f_syu=menbasic&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680143"
   },
   {
    "hotelNo": "160802",
@@ -129,6 +129,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=49253&f_syu=washitu3&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=1147708"
   },
   {
+   "hotelNo": "167844",
+   "name": "global cabin横浜中華街(ドーミーインチェーン)",
+   "lat": 35.44212910409274,
+   "lng": 139.64532134569004,
+   "station": "",
+   "review_avg": 4.39,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167844/167844.jpg",
+   "price": 4270,
+   "room": "【男性専用】カプセル《上段》",
+   "plan": "【5%OFF】【楽天スーパーSALE】global cabin スマートステイプラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167844&f_syu=upcapsule&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6678490"
+  },
+  {
    "hotelNo": "179215",
    "name": "シンプルホテル共栄",
    "lat": 35.4388276,
@@ -171,20 +185,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=31476&f_syu=sss&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3384853"
   },
   {
-   "hotelNo": "167844",
-   "name": "global cabin横浜中華街(ドーミーインチェーン)",
-   "lat": 35.44212910409274,
-   "lng": 139.64532134569004,
-   "station": "",
-   "review_avg": 4.39,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167844/167844.jpg",
-   "price": 4910,
-   "room": "【男性専用】カプセル《上段》",
-   "plan": "【5%OFF】【楽天スーパーSALE】global cabin スマートステイプラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167844&f_syu=upcapsule&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6678490"
-  },
-  {
    "hotelNo": "16513",
    "name": "マルタニホテル",
    "lat": 35.44883133,
@@ -207,10 +207,10 @@
    "review_avg": 4.3,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188295/188295.jpg",
    "price": 4950,
-   "room": "女性専用エリア",
+   "room": "男女共有エリア",
    "plan": "お得なスタンダード宿泊プラン|サウナ当日追加OK",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188295&f_syu=haretabi4&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6487151"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188295&f_syu=haretabi3&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6487151"
   },
   {
    "hotelNo": "168572",
@@ -241,6 +241,34 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=28604&f_syu=6&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5910887"
   },
   {
+   "hotelNo": "182371",
+   "name": "ホテルリブマックス横浜スタジアム前",
+   "lat": 35.4421183,
+   "lng": 139.6436922,
+   "station": "石川町",
+   "review_avg": 4.06,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/182371/182371.jpg",
+   "price": 5100,
+   "room": "シングルルーム【喫煙】セミダブルベッド",
+   "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン☆【素泊り】",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=182371&f_syu=sr-s&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740055"
+  },
+  {
+   "hotelNo": "161013",
+   "name": "ホテルリブマックス横浜元町駅前",
+   "lat": 35.4428842161913,
+   "lng": 139.64759527547554,
+   "station": "元町・中華街",
+   "review_avg": 3.88,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/161013/161013.jpg",
+   "price": 5100,
+   "room": "コンパクトシングル【喫煙】",
+   "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン【素泊り】",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=161013&f_syu=cs-kit&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740050"
+  },
+  {
    "hotelNo": "158605",
    "name": "ホテル アイマーレ 横浜伊勢佐木町",
    "lat": 35.43899738800547,
@@ -253,6 +281,20 @@
    "plan": "【さき楽】【早期割引】30日前の予約でお得に泊まろうプラン♪≪素泊まり・禁煙≫",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=158605&f_syu=raku_01&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3982938"
+  },
+  {
+   "hotelNo": "53080",
+   "name": "リゾートカプセル桜木町(BBHホテルグループ)",
+   "lat": 35.44897843,
+   "lng": 139.6309617,
+   "station": "桜木町",
+   "review_avg": 3.31,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/53080/53080.jpg",
+   "price": 5300,
+   "room": "スタンダードキャビン【全館禁煙】",
+   "plan": "【カード決済でラクラクチェックイン!】 素泊まり☆",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=53080&f_syu=sc&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4705937"
   },
   {
    "hotelNo": "861",
@@ -297,32 +339,32 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=5198&f_syu=sss&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6398757"
   },
   {
-   "hotelNo": "182371",
-   "name": "ホテルリブマックス横浜スタジアム前",
-   "lat": 35.4421183,
-   "lng": 139.6436922,
-   "station": "石川町",
-   "review_avg": 4.06,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/182371/182371.jpg",
+   "hotelNo": "108979",
+   "name": "ホテルリブマックスBUDGET横浜鶴見",
+   "lat": 35.50980345,
+   "lng": 139.679308,
+   "station": "鶴見",
+   "review_avg": 3.43,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/108979/108979.jpg",
    "price": 5525,
-   "room": "シングルルーム【喫煙】セミダブルベッド",
-   "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン☆【素泊り】",
+   "room": "セミダブルルーム【喫煙】",
+   "plan": "『リブ得』楽天最安値のスペシャルプラン【素泊まり】",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=182371&f_syu=sr-s&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740055"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=108979&f_syu=s-b&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5741448"
   },
   {
-   "hotelNo": "161013",
-   "name": "ホテルリブマックス横浜元町駅前",
-   "lat": 35.4428842161913,
-   "lng": 139.64759527547554,
-   "station": "元町・中華街",
-   "review_avg": 3.88,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/161013/161013.jpg",
+   "hotelNo": "135465",
+   "name": "ホテルリブマックスBUDGET横浜関内",
+   "lat": 35.44117091,
+   "lng": 139.6286817,
+   "station": "伊勢佐木長者町",
+   "review_avg": 3.5,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/135465/135465.jpg",
    "price": 5525,
-   "room": "コンパクトシングル【喫煙】",
+   "room": "シングルルーム【喫煙】",
    "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン【素泊り】",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=161013&f_syu=cs-kit&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740050"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135465&f_syu=skitu&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740067"
   },
   {
    "hotelNo": "171996",
@@ -367,20 +409,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=196891&f_syu=s1sn&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6271515"
   },
   {
-   "hotelNo": "108979",
-   "name": "ホテルリブマックスBUDGET横浜鶴見",
-   "lat": 35.50980345,
-   "lng": 139.679308,
-   "station": "鶴見",
-   "review_avg": 3.43,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/108979/108979.jpg",
-   "price": 5950,
-   "room": "セミダブルルーム【喫煙】",
-   "plan": "『リブ得』楽天最安値のスペシャルプラン【素泊まり】",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=108979&f_syu=s-b&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5741448"
-  },
-  {
    "hotelNo": "162847",
    "name": "ホテルリブマックス横浜関内駅前",
    "lat": 35.4431245,
@@ -393,34 +421,6 @@
    "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン【素泊り】",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=162847&f_syu=sb&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740061"
-  },
-  {
-   "hotelNo": "135465",
-   "name": "ホテルリブマックスBUDGET横浜関内",
-   "lat": 35.44117091,
-   "lng": 139.6286817,
-   "station": "伊勢佐木長者町",
-   "review_avg": 3.5,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/135465/135465.jpg",
-   "price": 5950,
-   "room": "シングルルーム【喫煙】",
-   "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン【素泊り】",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135465&f_syu=skitu&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740067"
-  },
-  {
-   "hotelNo": "184051",
-   "name": "チサンホテル横浜伊勢佐木町",
-   "lat": 35.4416023,
-   "lng": 139.6328382,
-   "station": "関内",
-   "review_avg": 4.16,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/184051/184051.jpg",
-   "price": 6030,
-   "room": "スタンダードダブル【喫煙】",
-   "plan": "【事前決済限定プラン】早割30プラン《素泊り》※予約確定後キャンセル規定適用",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=184051&f_syu=dst&f_hi1=2027-01-06&f_hi2=2027-01-07&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6454438"
   }
  ]
 }
