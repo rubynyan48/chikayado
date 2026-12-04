@@ -210,6 +210,8 @@ def fetch_hotels_around(venue, center, max_m, hotels):
                 "bath_type": tidy(h.get("bathType", "")),
                 "checkin": h.get("checkinTime", ""),
                 "checkout": h.get("checkoutTime", ""),
+                # 最終チェックイン（"29:00" は翌朝5時）。ライブの終演後に入れるかを出すため（12/5〜）
+                "last_checkin": h.get("lastCheckinTime") or "",
                 "rooms": h.get("hotelRoomNum"),
                 "smoking": smoking_status(collect_texts(entry, {"hotelFacilities", "roomFacilities", "note", "otherInformation"})),
             }

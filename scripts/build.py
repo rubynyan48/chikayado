@@ -258,6 +258,21 @@ def hotel_table(hotels, limit=None):
     )
 
 
+def late_ok(h):
+    """最終チェックインが24時以降か（楽天の "29:00" は翌朝5時）。終演後に入れる宿を選ぶため（12/5〜）。"""
+    m = re.match(r"(\d{1,2}):(\d{2})", h.get("last_checkin") or "")
+    return bool(m) and int(m.group(1)) >= 24
+
+
+def last_label(h):
+    """最終チェックインの時刻を読みやすくする（29:00 → 翌5:00、24:00 はそのまま）。"""
+    m = re.match(r"(\d{1,2}):(\d{2})", h.get("last_checkin") or "")
+    if not m:
+        return ""
+    hh, mm = int(m.group(1)), m.group(2)
+    return f"翌{hh - 24}:{mm}" if hh > 24 or (hh == 24 and mm != "00") else f"{hh}:{mm}"
+
+
 def hotel_cards(hotels, limit=6, vacancy=None, checkin=None, numbered=False):
     """宿を1軒ずつ、大きな写真と予約ボタンで見せる。"""
     out = []
@@ -276,7 +291,8 @@ def hotel_cards(hotels, limit=6, vacancy=None, checkin=None, numbered=False):
         rows.append(f'<tr><th>たばこ</th><td>{smoke_label(h)}{"（禁煙ルームあり）" if h.get("kinen_room") and h.get("smoking") != "全館禁煙" else ""}</td></tr>')
         if h.get("checkin"):
             out_time = f'（チェックアウト{escape(h["checkout"])}）' if h.get("checkout") else ""
-            rows.append(f'<tr><th>チェックイン</th><td>{escape(h["checkin"])}から{out_time}</td></tr>')
+            last = f'<span class="sub">最終チェックイン{last_label(h)}</span>' if last_label(h) else ""
+            rows.append(f'<tr><th>チェックイン</th><td>{escape(h["checkin"])}から{out_time}{last}</td></tr>')
         img = f'<img src="{escape(h["image"])}" alt="{escape(h["name"])}" loading="lazy">' if h.get("image") else ""
         access = f'<p class="hotel-access">{escape(h["access"])}</p>' if h.get("access") else ""
         out.append(
@@ -382,12 +398,13 @@ def compare_table(items, price_label="料金の目安"):
         rows.append(
             f'<tr data-dist="{h["distance_m"]}" data-price="{price or 999999}" data-rate="{h.get("review_avg") or 0}" '
             f'data-bath="{1 if h.get("daiyoku") or h.get("onsen") else 0}" data-smoke="{1 if h.get("smoking") == "喫煙できる場所あり" else 0}" '
-            f'data-walk="{1 if h["distance_m"] <= 1000 else 0}">'
+            f'data-walk="{1 if h["distance_m"] <= 1000 else 0}" data-late="{1 if late_ok(h) else 0}">'
             f'<th scope="row"><a href="{escape(book_url(h, h.get("offer")))}" rel="nofollow sponsored noopener" target="_blank">'
             f'{thumb}<span>{escape(h["name"])}</span></a></th>'
             f'<td class="num" data-label="会場まで">{dist_label(h["distance_m"])}<span class="sub">徒歩約{walk_min(h["distance_m"])}分</span></td>'
             f'<td class="num" data-label="{price_label}">{yen(price) or "なし"}</td><td class="rate" data-label="口コミ評価">{rate}</td>'
-            f'<td data-label="大浴場">{bath_label(h)}</td><td data-label="たばこ">{smoke_label(h)}</td>{subs}</tr>'
+            f'<td data-label="大浴場">{bath_label(h)}</td><td data-label="たばこ">{smoke_label(h)}</td>'
+            f'<td class="num" data-label="最終チェックイン">{last_label(h) or "ー"}</td>{subs}</tr>'
         )
     return Markup(
         '<div class="compare-block"><div class="sorter" role="group" aria-label="並べ替え"><button type="button" data-sort="dist" aria-pressed="true">近い順</button>'
@@ -395,11 +412,13 @@ def compare_table(items, price_label="料金の目安"):
         '<button type="button" data-sort="rate" aria-pressed="false">評価が高い順</button></div>'
         '<div class="filters" role="group" aria-label="絞り込み">'
         '<label><input type="checkbox" data-filter="walk">歩いて行ける</label>'
-        '<label><input type="checkbox" data-filter="bath">大浴場・温泉あり</label>'
+        + ('<label><input type="checkbox" data-filter="late">最終チェックインが24時以降</label>'
+           if any(late_ok(h) for h in items) else "")
+        + '<label><input type="checkbox" data-filter="bath">大浴場・温泉あり</label>'
         + ('<label><input type="checkbox" data-filter="smoke">喫煙できる場所あり</label>'
            if any(h.get("smoking") == "喫煙できる場所あり" for h in items) else "") + '</div>'
         '<div class="table-wrap compare-wrap"><table class="compare"><thead><tr><th scope="col">ホテル</th>'
-        f'<th class="num">会場まで</th><th class="num">{price_label}</th><th>口コミ評価</th><th>大浴場</th><th>たばこ</th>'
+        f'<th class="num">会場まで</th><th class="num">{price_label}</th><th>口コミ評価</th><th>大浴場</th><th>たばこ</th><th class="num">最終チェックイン</th>'
         '<th class="num">立地</th><th class="num">部屋</th><th class="num">食事</th></tr></thead><tbody>'
         + "".join(rows) + "</tbody></table></div></div>"
     )
