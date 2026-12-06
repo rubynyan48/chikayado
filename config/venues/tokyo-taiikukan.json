@@ -1,0 +1,49 @@
+{
+  "slug": "tokyo-taiikukan",
+  "name": "東京体育館",
+  "formal_name": "東京都立東京体育館",
+  "address": "東京都渋谷区千駄ヶ谷1-17-1",
+  "search_radius_km": 1.5,
+  "source": "tokyo_taiikukan",
+  "kind": "arena",
+  "hotel_area": "japan-national-stadium",
+  "area_label": "千駄ヶ谷・代々木",
+  "stations": [
+    {
+      "name": "千駄ケ谷駅",
+      "line": "JR総武線",
+      "walk_min": 1,
+      "lat": 35.68108,
+      "lng": 139.71148
+    },
+    {
+      "name": "国立競技場駅",
+      "line": "都営大江戸線",
+      "walk_min": 1,
+      "lat": 35.67989,
+      "lng": 139.71457
+    },
+    {
+      "name": "北参道駅",
+      "line": "東京メトロ副都心線",
+      "walk_min": 9,
+      "lat": 35.678459,
+      "lng": 139.705453
+    }
+  ],
+  "schedule_url": "https://www.tef.or.jp/tmg/",
+  "order": 38,
+  "max_hotels": 40,
+  "far_areas": [
+    {
+      "name": "新宿",
+      "chu": "tokyo",
+      "shou": "tokyo",
+      "sai": "F",
+      "why": "宿の数が多い。総武線で新宿から千駄ケ谷まで2駅"
+    }
+  ],
+  "hero_photos": {},
+  "lat": 35.68005,
+  "lng": 139.713501
+}

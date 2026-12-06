@@ -819,6 +819,8 @@ def marine_messe_parse(html, today=None):
             days.append(date(y, mo, dd))
         if not days or not name or re.search(r"中止|延期", name):
             continue
+        if re.search(r"(SV\.LEAGUE|B\.LEAGUE).*第\d+節", name):  # リーグ戦は載せない（IGアリーナ・クロコくんホールと同じ）
+            continue
         start, end = min(days), max(days)
         if end < today:
             continue
@@ -1180,8 +1182,55 @@ def belluna_dome(venue):
     return join_days(unique(items))
 
 
+def tokyo_taiikukan_parse(soup, today=None):
+    """東京体育館の「イベントを観戦したい」の表（メインアリーナの大会・公演、1ページ10件）。
+    日程は「2027年1月4日（月）～7日（木）／9日（土）～10日（日）」のように書かれるので、最初の日と最後の日を取る。"""
+    today = today or date.today()
+    out = []
+    for tr in soup.select("table.event-table tbody tr"):
+        tds = tr.find_all("td")
+        if len(tds) < 3 or "メインアリーナ" not in tds[0].get_text():
+            continue
+        days, y, mo = [], None, None
+        for m in re.finditer(r"(?:(\d{4})年)?(?:(\d{1,2})月)?(\d{1,2})日", clean(tds[1].get_text())):
+            y = int(m.group(1)) if m.group(1) else y
+            mo = int(m.group(2)) if m.group(2) else mo
+            if y and mo:
+                d = date(y, mo, int(m.group(3)))
+                if days and d < days[-1]:  # 12月30日～1月2日のように年をまたぐとき
+                    d = date(y + 1, mo, int(m.group(3))) if not m.group(1) else d
+                days.append(d)
+        name = clean(tds[2].get_text(" "))
+        if not days or not name or re.search(r"中止|延期", name):
+            continue
+        if re.search(r"(SV\.LEAGUE|B\.LEAGUE).*第\d+節", name):  # リーグ戦は載せない（IGアリーナ・クロコくんホールと同じ）
+            continue
+        a = tds[5].find("a") if len(tds) > 5 else None
+        organizer = clean(tds[4].get_text()) if len(tds) > 4 else ""
+        out.append(event(name, days[0].isoformat(), days[-1].isoformat(), organizer=organizer,
+                         url=a["href"] if a and a.get("href", "").startswith("http") else ""))
+    return [e for e in out if e["end"] >= today.isoformat()]
+
+
+def tokyo_taiikukan(venue):
+    """公式のトップの表は10件ずつで、2ページ目からはフォームの送信（同じURLへのPOST）で読み込む。"""
+    url = "https://www.tef.or.jp/tmg/"
+    first = get_html(url)
+    items = tokyo_taiikukan_parse(first)
+    pager = first.select_one("#te-pager li[data-total]")
+    total = int(pager["data-total"]) if pager and pager.get("data-total", "").isdigit() else 1
+    for page in range(2, min(total, 6) + 1):
+        time.sleep(1.5)
+        res = requests.post(url, data={"h_te_startDate": "false", "h_te_endDate": "false", "h_te_category": "75,90",
+                                       "h_te_current_page": str(page), "h_process_type": "te"},
+                            headers={"User-Agent": UA, "Accept-Language": "ja", "Referer": url}, timeout=40)
+        res.raise_for_status()
+        items += tokyo_taiikukan_parse(BeautifulSoup(res.text, "html.parser"))
+    return unique(items)
+
+
 SOURCES = {"manual": lambda venue: [],  # 日程は config/manual_events.json に手で足す（コスプレイベントの街の会場、11/16〜）
-           "ig_arena": ig_arena, "kobe_world": kobe_world, "kuroko_hall": kuroko_hall, "sekisui": sekisui,
+           "ig_arena": ig_arena, "kobe_world": kobe_world, "kuroko_hall": kuroko_hall, "tokyo_taiikukan": tokyo_taiikukan, "sekisui": sekisui,
            "keio_arena": keio_arena, "aichi_sky_expo": aichi_sky_expo, "belluna_dome": belluna_dome,
     "sapporo_dome": sapporo_dome,
     "marine_messe": marine_messe,
