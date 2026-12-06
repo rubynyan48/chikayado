@@ -819,6 +819,8 @@ def marine_messe_parse(html, today=None):
             days.append(date(y, mo, dd))
         if not days or not name or re.search(r"中止|延期", name):
             continue
+        if re.search(r"(SV\.LEAGUE|B\.LEAGUE).*第\d+節", name):  # リーグ戦は載せない（IGアリーナ・クロコくんホールと同じ）
+            continue
         start, end = min(days), max(days)
         if end < today:
             continue
@@ -1200,6 +1202,8 @@ def tokyo_taiikukan_parse(soup, today=None):
                 days.append(d)
         name = clean(tds[2].get_text(" "))
         if not days or not name or re.search(r"中止|延期", name):
+            continue
+        if re.search(r"(SV\.LEAGUE|B\.LEAGUE).*第\d+節", name):  # リーグ戦は載せない（IGアリーナ・クロコくんホールと同じ）
             continue
         a = tds[5].find("a") if len(tds) > 5 else None
         organizer = clean(tds[4].get_text()) if len(tds) > 4 else ""
