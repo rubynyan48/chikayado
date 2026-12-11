@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-11",
  "checkin": "2027-01-16",
  "hotels": [
   {
@@ -31,6 +31,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=52125&f_syu=sauna1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
+   "hotelNo": "199049",
+   "name": "MANGA ART HOTEL, TOKYO",
+   "lat": 35.6937795,
+   "lng": 139.7645491,
+   "station": "小川町",
+   "review_avg": 3.84,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/199049/199049.jpg",
+   "price": 3688,
+   "room": "【男性専用フロア】【上段ベッド】",
+   "plan": "",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199049&f_syu=man_up&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
    "hotelNo": "75300",
    "name": "カプセルホテル レインボー総武線・葛飾区・新小岩店",
    "lat": 35.71566573,
@@ -39,24 +53,10 @@
    "review_avg": 4.21,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/75300/75300.jpg",
    "price": 3700,
-   "room": "※上段指定 カプセルルーム【男性専用】",
+   "room": "※下段指定 カプセルルーム【男性専用】",
    "plan": "カプセルーム【素泊まり】禁煙",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=75300&f_syu=cap11&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4013701"
-  },
-  {
-   "hotelNo": "199049",
-   "name": "MANGA ART HOTEL, TOKYO",
-   "lat": 35.6937795,
-   "lng": 139.7645491,
-   "station": "小川町",
-   "review_avg": 3.84,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/199049/199049.jpg",
-   "price": 3763,
-   "room": "【男性専用フロア】【上段ベッド】",
-   "plan": "",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199049&f_syu=man_up&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=75300&f_syu=cap20&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4013701"
   },
   {
    "hotelNo": "80891",
@@ -73,18 +73,32 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=80891&f_syu=001&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "167654",
-   "name": "plat hostel keikyu asakusa station",
-   "lat": 35.71341594996243,
-   "lng": 139.79032719386578,
-   "station": "浅草",
-   "review_avg": 3.5,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167654/167654.jpg",
-   "price": 4050,
-   "room": "女性専用ドミトリー",
-   "plan": "【首都圏★返金不可】お得に浅草ステイ!",
+   "hotelNo": "166407",
+   "name": "ドシー五反田",
+   "lat": 35.62618743387598,
+   "lng": 139.72582078650817,
+   "station": "五反田",
+   "review_avg": 3.47,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/166407/166407.jpg",
+   "price": 3929,
+   "room": "男性用スリーピングポッド 禁煙(割引)",
+   "plan": "返金不可・オンライン決済プラン",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=166407&f_syu=m02_pax&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916666"
+  },
+  {
+   "hotelNo": "29159",
+   "name": "ホテル アカイ",
+   "lat": 35.74487065,
+   "lng": 139.854967,
+   "station": "青砥",
+   "review_avg": 3.71,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29159/29159.jpg",
+   "price": 4000,
+   "room": "【カプセル】インターネット無線LAN対応(男性専用)♪",
+   "plan": "",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167654&f_syu=femaledorm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4933812"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=29159&f_syu=c&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "195122",
@@ -151,24 +165,10 @@
    "review_avg": 4.08,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29338/29338.jpg",
    "price": 4500,
-   "room": "禁煙のシングル「小個室」冷蔵庫なし",
+   "room": "喫煙可の「小洋室」 冷蔵庫付き(男性フロア)",
    "plan": "",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=29338&f_syu=s2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
-  },
-  {
-   "hotelNo": "179592",
-   "name": "plat hostel keikyu haneda home",
-   "lat": 35.54790550697333,
-   "lng": 139.74874944660965,
-   "station": "穴守稲荷",
-   "review_avg": 3.97,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/179592/179592.jpg",
-   "price": 4530,
-   "room": "男女共同ドミトリー/快適なマットレスと羽毛布団!",
-   "plan": "【返金不可プラン】お一人様からご予約可能! 羽田空港からのアクセス抜群!",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179592&f_syu=djdorm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4698855"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=29338&f_syu=s-smoking&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "164827",
@@ -179,24 +179,38 @@
    "review_avg": 3.62,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/164827/164827.jpg",
    "price": 4560,
-   "room": "●セキュリティー万全●男性ドミトリー",
+   "room": "■セキュリティー万全■女性ドミトリー",
    "plan": "【楽天スーパーSALE】スタンダード/東京タワー徒歩♪空港アクセスも抜群で観光やビジネスの拠点に最適",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164827&f_syu=007&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6670812"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164827&f_syu=008&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6670812"
   },
   {
-   "hotelNo": "164962",
-   "name": "ビーグル東京ホステル&アパートメンツ",
-   "lat": 35.5504934,
-   "lng": 139.7410617,
-   "station": "大鳥居",
-   "review_avg": 4.04,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/164962/164962.jpg",
+   "hotelNo": "165554",
+   "name": "東京ゲストハウス板橋宿",
+   "lat": 35.75615950156604,
+   "lng": 139.6972818134918,
+   "station": "中板橋",
+   "review_avg": 4.25,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/165554/165554.jpg",
    "price": 4700,
-   "room": "【男性専用】早割30・クレイドル(相部屋・二段ベッド)",
-   "plan": "★30日前までのご予約でお得★ 【早割30】素泊まりプラン",
+   "room": "3階エコノミードミトリーA",
+   "plan": "3階男女混合10名禁煙ドミトリーA",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164962&f_syu=13&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6436401"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=165554&f_syu=mda&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4526672"
+  },
+  {
+   "hotelNo": "179592",
+   "name": "plat hostel keikyu haneda home",
+   "lat": 35.54790550697333,
+   "lng": 139.74874944660965,
+   "station": "穴守稲荷",
+   "review_avg": 3.97,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/179592/179592.jpg",
+   "price": 4800,
+   "room": "女性専用ドミトリー◎女性専用シャワーあり",
+   "plan": "【返金不可プラン】お一人様からご予約可能! 羽田空港からのアクセス抜群!",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179592&f_syu=jodorm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4698855"
   },
   {
    "hotelNo": "197899",
@@ -208,9 +222,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/197899/197899.jpg",
    "price": 4800,
    "room": "MIXドミトリー",
-   "plan": "",
+   "plan": "ドミトリー素泊まりプラン",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197899&f_syu=e10mix2f&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197899&f_syu=e10mix2f&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6376889"
   },
   {
    "hotelNo": "188708",
@@ -236,9 +250,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191514/191514.jpg",
    "price": 5000,
    "room": "ドミトリー",
-   "plan": "レイトチェックアウトプラン(ドミトリー)",
+   "plan": "",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191514&f_syu=dormitory&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6601544"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191514&f_syu=dormitory&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "137351",
@@ -277,10 +291,24 @@
    "review_avg": 4.26,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/84733/84733.jpg",
    "price": 5100,
-   "room": "【女性専用フロアー/カプセルルーム】",
-   "plan": "【さき楽30|素泊まり|女性】予定が決まっているならお得!30日前までの早期予約!",
+   "room": "【男性専用フロアー/カプセルルーム】",
+   "plan": "【さき楽30|素泊まり|男性】予定が決まっているならお得!30日前までの早期予約!",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=84733&f_syu=cap_w&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6489172"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=84733&f_syu=cap_m&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6489173"
+  },
+  {
+   "hotelNo": "191633",
+   "name": "unito light SHIMBASHI",
+   "lat": 35.663521,
+   "lng": 139.7539178,
+   "station": "新橋",
+   "review_avg": 2.4,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191633/191633.jpg",
+   "price": 5182,
+   "room": "男女共用ドミトリー(シングルベッド)",
+   "plan": "【スタンダードプラン】新橋駅から徒歩9分!カプセルベッド!【男女混合ドミトリー】",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191633&f_syu=unito-shim&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5921971"
   },
   {
    "hotelNo": "141399",
@@ -305,10 +333,10 @@
    "review_avg": 4.37,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/137441/137441.jpg",
    "price": 5200,
-   "room": "〈新〉カプセル 上段 【男性専用】",
-   "plan": "(新)カプセル上段宿泊 【男性専用】",
+   "room": "カプセル 上段 【男性専用】",
+   "plan": "カプセル上段宿泊 【男性専用】",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=137441&f_syu=d1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6376988"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=137441&f_syu=c1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5770941"
   },
   {
    "hotelNo": "179670",
@@ -325,20 +353,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179670&f_syu=sauna01&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5067535"
   },
   {
-   "hotelNo": "191633",
-   "name": "unito light SHIMBASHI",
-   "lat": 35.663521,
-   "lng": 139.7539178,
-   "station": "新橋",
-   "review_avg": 2.4,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191633/191633.jpg",
-   "price": 5211,
-   "room": "男女共用ドミトリー(シングルベッド)",
-   "plan": "【スタンダードプラン】新橋駅から徒歩9分!カプセルベッド!【男女混合ドミトリー】",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191633&f_syu=unito-shim&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5921971"
-  },
-  {
    "hotelNo": "199343",
    "name": "東京ゲストハウス王子ミュージックラウンジ",
    "lat": 35.7518429,
@@ -351,6 +365,20 @@
    "plan": "room only",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199343&f_syu=fd&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6488799"
+  },
+  {
+   "hotelNo": "179995",
+   "name": "unito CHIYODA",
+   "lat": 35.6948119,
+   "lng": 139.7792996,
+   "station": "岩本町",
+   "review_avg": 3.56,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/179995/179995.jpg",
+   "price": 5470,
+   "room": "男性用デラックスカプセル",
+   "plan": "【スタンダードプラン】秋葉原駅から徒歩8分!広々カプセルベッド!",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179995&f_syu=1234bg&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4746470"
   },
   {
    "hotelNo": "153390",
@@ -437,20 +465,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=192794&f_syu=women&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "179995",
-   "name": "unito CHIYODA",
-   "lat": 35.6948119,
-   "lng": 139.7792996,
-   "station": "岩本町",
-   "review_avg": 3.56,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/179995/179995.jpg",
-   "price": 5609,
-   "room": "男性用デラックスカプセル",
-   "plan": "【スタンダードプラン】秋葉原駅から徒歩8分!広々カプセルベッド!",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179995&f_syu=1234bg&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4746470"
-  },
-  {
    "hotelNo": "187657",
    "name": "サウナセンター新大久保",
    "lat": 35.7001088,
@@ -493,34 +507,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=173136&f_syu=01&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "196696",
-   "name": "HOTEL WINDS ASAKUSA Capsule Inn",
-   "lat": 35.7070576,
-   "lng": 139.7851784,
-   "station": "御徒町",
-   "review_avg": 3.33,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/196696/196696.jpg",
-   "price": 5800,
-   "room": "男女共用シングルカプセル",
-   "plan": "【さき楽30】30日前までの予約&返金不可でお得!新御徒町駅徒歩約3分のカプセルホテル",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=196696&f_syu=singlecap&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6604461"
-  },
-  {
-   "hotelNo": "166407",
-   "name": "ドシー五反田",
-   "lat": 35.62618743387598,
-   "lng": 139.72582078650817,
-   "station": "五反田",
-   "review_avg": 3.47,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/166407/166407.jpg",
-   "price": 5893,
-   "room": "女性用スリーピングポッド 禁煙(割引)",
-   "plan": "返金不可・オンライン決済プラン",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=166407&f_syu=f02_pax&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916666"
-  },
-  {
    "hotelNo": "188306",
    "name": "ホテルプラスホステル東京浅草1",
    "lat": 35.7100512,
@@ -529,10 +515,10 @@
    "review_avg": 3.91,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188306/188306.jpg",
    "price": 5893,
-   "room": "ドミトリールーム 女性用 ベッド1名分",
+   "room": "ドミトリールーム 男女共用 ベッド1名分",
    "plan": "返金不可・オンライン決済プラン",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188306&f_syu=d03_p&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916591"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188306&f_syu=d01_p&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916591"
   },
   {
    "hotelNo": "39429",
@@ -633,20 +619,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=165767&f_syu=dormitory4&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "202239",
-   "name": "阿佐ヶ谷 いりぐち",
-   "lat": 35.7051905,
-   "lng": 139.6377338,
-   "station": "阿佐ヶ谷",
-   "review_avg": 4.5,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202239/202239.jpg",
-   "price": 6000,
-   "room": "【手作り2段ベッド】朝食付シングルベッド ドミトリールーム",
-   "plan": "",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202239&f_syu=202607&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
-  },
-  {
    "hotelNo": "128553",
    "name": "二見館",
    "lat": 35.74772169,
@@ -661,20 +633,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=128553&f_syu=t1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "200907",
-   "name": "Hanano Sato|池袋全7室宿泊施設 和室洋室豊富 コミック街近く 東京観光便利拠点 ^",
-   "lat": 35.7389701,
-   "lng": 139.7065568,
-   "station": "北池袋",
-   "review_avg": null,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/200907/200907.jpg",
-   "price": 6055,
-   "room": "スタンダードルーム",
-   "plan": "【楽天スーパーSALE】池袋201号コンパクト洋室 ダブルベッド・室内冷蔵庫完備、2",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=200907&f_syu=1693078_2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6655826"
-  },
-  {
    "hotelNo": "190837",
    "name": "smart room tokyo koiwa city ^",
    "lat": 35.7321863,
@@ -687,6 +645,20 @@
    "plan": "小岩駅徒歩4分/WiFi/無料アメニティ/個室/部屋複数予約可/OA061",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=190837&f_syu=986252_1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6099626"
+  },
+  {
+   "hotelNo": "200907",
+   "name": "Hanano Sato|池袋全7室宿泊施設 和室洋室豊富 コミック街近く 東京観光便利拠点 ^",
+   "lat": 35.7389701,
+   "lng": 139.7065568,
+   "station": "北池袋",
+   "review_avg": null,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/200907/200907.jpg",
+   "price": 6159,
+   "room": "スタンダードルーム",
+   "plan": "【楽天スーパーSALE】302室|コンパクト和室 銀座新宿直通 徒歩圏銭湯多数 無料",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=200907&f_syu=1693551_3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6655823"
   },
   {
    "hotelNo": "185252",
@@ -731,6 +703,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=180412&f_syu=dom&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6013500"
   },
   {
+   "hotelNo": "196696",
+   "name": "HOTEL WINDS ASAKUSA Capsule Inn",
+   "lat": 35.7070576,
+   "lng": 139.7851784,
+   "station": "御徒町",
+   "review_avg": 3.33,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/196696/196696.jpg",
+   "price": 6400,
+   "room": "男女共用シングルカプセル",
+   "plan": "【さき楽30】30日前までの予約&返金不可でお得!新御徒町駅徒歩約3分のカプセルホテル",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=196696&f_syu=singlecap&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6604461"
+  },
+  {
    "hotelNo": "2337",
    "name": "ホテル 寿陽",
    "lat": 35.72681011,
@@ -743,20 +729,6 @@
    "plan": "",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=2337&f_syu=jyhjpnstv&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
-  },
-  {
-   "hotelNo": "180080",
-   "name": "イージーステイ蒲田",
-   "lat": 35.5628496,
-   "lng": 139.7148249,
-   "station": "蒲田",
-   "review_avg": 4.23,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/180080/180080.jpg",
-   "price": 6500,
-   "room": "【男性専用】横型スタンダードキャビン(上段)",
-   "plan": "【男性専用】カレーorカップ麺1食無料!ドリンク飲み放題♪",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=180080&f_syu=5004&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5779556"
   },
   {
    "hotelNo": "202476",
@@ -829,20 +801,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202480&f_syu=2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "188688",
-   "name": "Tokyo Guesthouse HIVE",
-   "lat": 35.69245780903959,
-   "lng": 139.7815274478752,
-   "station": "馬喰町",
-   "review_avg": 3.94,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188688/188688.jpg",
-   "price": 6800,
-   "room": "男女混合ドミトリー1名",
-   "plan": "【楽天スーパーSALE】素泊まりプラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188688&f_syu=08&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6658782"
-  },
-  {
    "hotelNo": "183596",
    "name": "bnb+ 新橋店",
    "lat": 35.66415,
@@ -913,34 +871,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=178936&f_syu=r_sdm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4657780"
   },
   {
-   "hotelNo": "11315",
-   "name": "ホテル奉仕会館",
-   "lat": 35.69279681,
-   "lng": 139.783464,
-   "station": "馬喰横山",
-   "review_avg": 3.79,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/11315/11315.jpg",
-   "price": 7200,
-   "room": "【個室・素泊まり】☆トリプルルーム☆ご家族や友人同士で♪",
-   "plan": "☆都心へのアクセス抜群☆3路線の駅から徒歩3分!出張や旅行に最適な都心の個室素泊まり☆",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=11315&f_syu=triple&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4073887"
-  },
-  {
-   "hotelNo": "191976",
-   "name": "Akasaka Guesthouse HIVE",
-   "lat": 35.6722175,
-   "lng": 139.7397644,
-   "station": "赤坂",
-   "review_avg": null,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191976/191976.jpg",
-   "price": 7200,
-   "room": "男女混合ドミトリー1名",
-   "plan": "【さき楽28】室数限定!早割プラン!",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191976&f_syu=01&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5967305"
-  },
-  {
    "hotelNo": "172921",
    "name": "CAFE/MINIMAL HOTEL OUR OUR(アウア)",
    "lat": 35.699096,
@@ -981,6 +911,20 @@
    "plan": "【コスパ重視プラン】南千住駅から徒歩4分|予定が決まっている方におすすめ!",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=177529&f_syu=mandorm1p&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6013237"
+  },
+  {
+   "hotelNo": "201745",
+   "name": "ファーストキャビン秋葉原",
+   "lat": 35.6977006,
+   "lng": 139.7771493,
+   "station": "秋葉原",
+   "review_avg": 3.83,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/201745/201745.jpg",
+   "price": 7480,
+   "room": "【男性専用】ビジネスクラスキャビン",
+   "plan": "【事前カード決済限定・返金不可】事前決済でストレスフリーチェックインプラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=201745&f_syu=bcm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6529341"
   },
   {
    "hotelNo": "202956",
@@ -1025,20 +969,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202481&f_syu=1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "188895",
-   "name": "A未来 王子",
-   "lat": 35.7526208,
-   "lng": 139.7447455,
-   "station": "王子",
-   "review_avg": 4.33,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188895/188895.jpg",
-   "price": 7500,
-   "room": "【禁煙】ツインルーム",
-   "plan": "【素泊まり】王子駅から徒歩10分!アパートメントタイプのお部屋でシンプルステイ。",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188895&f_syu=sntwin&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5853907"
-  },
-  {
    "hotelNo": "170192",
    "name": "木場の鶴CraneHotel ^",
    "lat": 35.669737,
@@ -1053,6 +983,48 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=170192&f_syu=1739311_1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6625813"
   },
   {
+   "hotelNo": "180080",
+   "name": "イージーステイ蒲田",
+   "lat": 35.5628496,
+   "lng": 139.7148249,
+   "station": "蒲田",
+   "review_avg": 4.23,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/180080/180080.jpg",
+   "price": 7600,
+   "room": "【男性専用】縦型スタンダードキャビン(上段)",
+   "plan": "【男性専用】カレーorカップ麺1食無料!ドリンク飲み放題♪",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=180080&f_syu=5002&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5779556"
+  },
+  {
+   "hotelNo": "188688",
+   "name": "Tokyo Guesthouse HIVE",
+   "lat": 35.69245780903959,
+   "lng": 139.7815274478752,
+   "station": "馬喰町",
+   "review_avg": 3.94,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188688/188688.jpg",
+   "price": 7650,
+   "room": "男女混合ドミトリー1名",
+   "plan": "【楽天スーパーSALE】素泊まりプラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188688&f_syu=08&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6658782"
+  },
+  {
+   "hotelNo": "151216",
+   "name": "東京有明BAY HOTEL(東京有明ベイホテル)",
+   "lat": 35.6392847,
+   "lng": 139.80511509999997,
+   "station": "東雲",
+   "review_avg": 3.93,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/151216/151216.jpg",
+   "price": 7650,
+   "room": "【男性専用】カプセル テレビ付 2F シャワー・トイレ共同",
+   "plan": "≪さき楽≫宿泊日の30日前までの予約がお得【早期割30】",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=151216&f_syu=1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4299834"
+  },
+  {
    "hotelNo": "201361",
    "name": "池袋駅徒歩圏内|新宿・渋谷・銀座・上野・秋葉原直行 冷蔵庫・ドライヤー・高速Wi-Fi完備 ^",
    "lat": 35.737421,
@@ -1062,23 +1034,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/201361/201361.jpg",
    "price": 7725,
    "room": "スタンダードルーム",
-   "plan": "【楽天スーパーSALE】池袋駅数分|新宿・渋谷・銀座・上野・秋葉原直通|新築整った部",
+   "plan": "【楽天スーパーSALE】池袋駅至近|新宿・渋谷・銀座・上野・秋葉原へ一直線|新築清潔",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=201361&f_syu=1765996_2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6655846"
-  },
-  {
-   "hotelNo": "201745",
-   "name": "ファーストキャビン秋葉原",
-   "lat": 35.6977006,
-   "lng": 139.7771493,
-   "station": "秋葉原",
-   "review_avg": 3.83,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/201745/201745.jpg",
-   "price": 7742,
-   "room": "【男性専用】ビジネスクラスキャビン",
-   "plan": "【事前カード決済限定・返金不可】事前決済でストレスフリーチェックインプラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=201745&f_syu=bcm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6529341"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=201361&f_syu=1765967_2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6655851"
   },
   {
    "hotelNo": "201688",
@@ -1123,6 +1081,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=165948&f_syu=1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5397755"
   },
   {
+   "hotelNo": "202239",
+   "name": "阿佐ヶ谷 いりぐち",
+   "lat": 35.7051905,
+   "lng": 139.6377338,
+   "station": "阿佐ヶ谷",
+   "review_avg": 4.5,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202239/202239.jpg",
+   "price": 8000,
+   "room": "【手作り2段ベッド】朝食付シングルベッド ドミトリールーム",
+   "plan": "",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202239&f_syu=202607&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
    "hotelNo": "193512",
    "name": "Guesthouse Akasaka",
    "lat": 35.6728528,
@@ -1146,9 +1118,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/161083/161083.jpg",
    "price": 8280,
    "room": "男女共用ドミトリー",
-   "plan": "",
+   "plan": "素泊まりプラン",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=161083&f_syu=md24&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=161083&f_syu=md24&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6669351"
   },
   {
    "hotelNo": "202955",
@@ -1207,18 +1179,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202571&f_syu=1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "151216",
-   "name": "東京有明BAY HOTEL(東京有明ベイホテル)",
-   "lat": 35.6392847,
-   "lng": 139.80511509999997,
-   "station": "東雲",
-   "review_avg": 3.93,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/151216/151216.jpg",
-   "price": 8585,
-   "room": "【男性専用】カプセル テレビ付 2F シャワー・トイレ共同",
-   "plan": "≪さき楽≫宿泊日の30日前までの予約がお得【早期割30】",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=151216&f_syu=1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4299834"
+   "hotelNo": "188895",
+   "name": "A未来 王子",
+   "lat": 35.7526208,
+   "lng": 139.7447455,
+   "station": "王子",
+   "review_avg": 4.33,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188895/188895.jpg",
+   "price": 8500,
+   "room": "【禁煙】ダブルルーム(フランスベッド)",
+   "plan": "【素泊まり】王子駅から徒歩10分!アパートメントタイプのお部屋でシンプルステイ。",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188895&f_syu=france&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5853907"
   },
   {
    "hotelNo": "197569",
@@ -1249,6 +1221,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=182079&f_syu=r_sdm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5002045"
   },
   {
+   "hotelNo": "164962",
+   "name": "ビーグル東京ホステル&アパートメンツ",
+   "lat": 35.5504934,
+   "lng": 139.7410617,
+   "station": "大鳥居",
+   "review_avg": 4.04,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/164962/164962.jpg",
+   "price": 8700,
+   "room": "【男性専用】早割30・クレイドル(相部屋・二段ベッド)",
+   "plan": "★30日前までのご予約でお得★ 【早割30】素泊まりプラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164962&f_syu=13&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6436401"
+  },
+  {
    "hotelNo": "12534",
    "name": "ビジネスホテル オーク・イン3 蒲田東口",
    "lat": 35.56366791,
@@ -1263,18 +1249,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=12534&f_syu=sbt&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4713671"
   },
   {
-   "hotelNo": "162859",
-   "name": "WISE OWL HOSTELS SHIBUYA",
-   "lat": 35.6537001,
-   "lng": 139.68977429999995,
-   "station": "池尻大橋",
-   "review_avg": 3.8,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/162859/162859.jpg",
-   "price": 9100,
-   "room": "女性ドミトリーBUNKベッド6名用",
-   "plan": "",
+   "hotelNo": "191976",
+   "name": "Akasaka Guesthouse HIVE",
+   "lat": 35.6722175,
+   "lng": 139.7397644,
+   "station": "赤坂",
+   "review_avg": null,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191976/191976.jpg",
+   "price": 9000,
+   "room": "男女混合ドミトリー1名",
+   "plan": "【さき楽28】室数限定!早割プラン!",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=162859&f_syu=6fem&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191976&f_syu=01&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5967305"
   },
   {
    "hotelNo": "29199",
@@ -1300,9 +1286,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/195198/195198.jpg",
    "price": 9291,
    "room": "スタンダードルーム",
-   "plan": "【楽天スーパーSALE】ファミリータイプ102",
+   "plan": "【楽天スーパーSALE】ファミリータイプ201",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=195198&f_syu=1342507_3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6655806"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=195198&f_syu=1342528_3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6655810"
   },
   {
    "hotelNo": "168694",
@@ -1313,24 +1299,24 @@
    "review_avg": 3.24,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/168694/168694.jpg",
    "price": 9400,
-   "room": "男性専用ドミトリールーム",
+   "room": "女性専用ドミトリールーム",
    "plan": "",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=168694&f_syu=a1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=168694&f_syu=a2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "184874",
-   "name": "レンブラントキャビン&スパ新橋",
-   "lat": 35.6664936,
-   "lng": 139.7558742,
-   "station": "新橋",
-   "review_avg": 4.12,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/184874/184874.jpg",
+   "hotelNo": "52228",
+   "name": "ホテルブーゲンビリア板橋",
+   "lat": 35.7453031,
+   "lng": 139.7206895,
+   "station": "板橋",
+   "review_avg": 3.82,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/52228/52228.jpg",
    "price": 9400,
-   "room": "【男性専用】キャビン(禁煙)指定なし",
-   "plan": "【新橋駅近】【男性ONLY】サウナでリフレッシュ! 疲労回復カプセルステイ",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=184874&f_syu=men1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5622020"
+   "room": "喫煙セミシングル ベッド長170cm",
+   "plan": "お得に★事前決済限定★素泊まりプラン",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=52228&f_syu=ss&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4831538"
   },
   {
    "hotelNo": "166450",
@@ -1361,6 +1347,34 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=187660&f_syu=02&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5739535"
   },
   {
+   "hotelNo": "184874",
+   "name": "レンブラントキャビン&スパ新橋",
+   "lat": 35.6664936,
+   "lng": 139.7558742,
+   "station": "新橋",
+   "review_avg": 4.12,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/184874/184874.jpg",
+   "price": 9630,
+   "room": "【男性専用】キャビン(禁煙)指定なし",
+   "plan": "【新橋駅近】【男性ONLY】サウナでリフレッシュ! 疲労回復カプセルステイ",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=184874&f_syu=men1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5622020"
+  },
+  {
+   "hotelNo": "153603",
+   "name": "安心お宿 Tokyo Woman 新宿荻窪店",
+   "lat": 35.7047011,
+   "lng": 139.61679779999997,
+   "station": "荻窪",
+   "review_avg": 4.45,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/153603/153603.jpg",
+   "price": 9680,
+   "room": "【おまかせ】カプセル【女性専用】",
+   "plan": "<女性専用>1泊につき1000円OFF!室数限定のお得なスペシャルプラン♪",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=153603&f_syu=20261204&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6691145"
+  },
+  {
    "hotelNo": "195991",
    "name": "GRAND HOSTEL LDK 東京西葛西(TOKYO NISHIKASAI)",
    "lat": 35.66379851945514,
@@ -1387,34 +1401,6 @@
    "plan": "【宿泊のみ】渋谷・新宿などアクセス良好!原宿徒歩圏内!【事前決済可】",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164463&f_syu=mix1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4082609"
-  },
-  {
-   "hotelNo": "44059",
-   "name": "大塚シティホテル",
-   "lat": 35.73033559,
-   "lng": 139.7297893,
-   "station": "大塚",
-   "review_avg": 3.58,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/44059/44059.jpg",
-   "price": 9800,
-   "room": "セミダブルベッド使用シングル【喫煙】",
-   "plan": "事前カード決済限定プラン",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=44059&f_syu=s&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5837080"
-  },
-  {
-   "hotelNo": "158576",
-   "name": "B&Bなごみ",
-   "lat": 35.78554,
-   "lng": 139.67842040000005,
-   "station": "蓮根",
-   "review_avg": 3.79,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/158576/158576.jpg",
-   "price": 9850,
-   "room": "ダブル一人使用",
-   "plan": "【禁煙】素泊まり シングルユース 28日前予約返金不可割引",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=158576&f_syu=ws&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5149607"
   },
   {
    "hotelNo": "5692",
@@ -1473,18 +1459,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164975&f_syu=0002&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5467616"
   },
   {
-   "hotelNo": "153603",
-   "name": "安心お宿 Tokyo Woman 新宿荻窪店",
-   "lat": 35.7047011,
-   "lng": 139.61679779999997,
-   "station": "荻窪",
-   "review_avg": 4.45,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/153603/153603.jpg",
-   "price": 10146,
-   "room": "【上段】カプセル【女性専用】",
-   "plan": "【楽天スーパーSALE】<女性専用>高級美容家電を使い放題!朝食付スタンダードプラン(12月)",
+   "hotelNo": "162859",
+   "name": "WISE OWL HOSTELS SHIBUYA",
+   "lat": 35.6537001,
+   "lng": 139.68977429999995,
+   "station": "池尻大橋",
+   "review_avg": 3.8,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/162859/162859.jpg",
+   "price": 10100,
+   "room": "女性ドミトリーBUNKベッド6名用",
+   "plan": "",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=153603&f_syu=202504121&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6664325"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=162859&f_syu=6fem&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "162998",
@@ -1543,34 +1529,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=128267&f_syu=mcbshdjdv&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6666614"
   },
   {
-   "hotelNo": "147662",
-   "name": "安心お宿 Tokyo Man 新宿駅南口店",
-   "lat": 35.6893351,
-   "lng": 139.7029496,
-   "station": "新宿",
-   "review_avg": 4.34,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/147662/147662.jpg",
-   "price": 10512,
-   "room": "【上段】カプセル【男性専用】",
-   "plan": "【楽天スーパーSALE】<男性専用>サウナ完備!朝食・夜食・お酒付きスタンダードプラン(12月)",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147662&f_syu=27112024&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6666618"
-  },
-  {
-   "hotelNo": "181520",
-   "name": "Tabist ホテルオーロラ池袋",
-   "lat": 35.7322849,
-   "lng": 139.7059232,
-   "station": "池袋",
-   "review_avg": 3.6,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/181520/181520.jpg",
-   "price": 10735,
-   "room": "【喫煙】ダブルルーム",
-   "plan": "【素泊まり】★事前決済限定★通常価格よりお得!◎Wifi完備☆求め安さと使い易さを両立(通年)",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=181520&f_syu=sm_double&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5043538"
-  },
-  {
    "hotelNo": "167137",
    "name": "赤坂の里Premium",
    "lat": 35.674103,
@@ -1627,18 +1585,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=166489&f_syu=pp104&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4638418"
   },
   {
-   "hotelNo": "169676",
-   "name": "マーベラス東大井 ^",
-   "lat": 35.6050526,
-   "lng": 139.74165,
-   "station": "鮫洲",
-   "review_avg": 4.29,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/169676/169676.jpg",
-   "price": 11275,
-   "room": "スタンダードルーム",
-   "plan": "【楽天スーパーSALE】302号室/鮫洲駅徒歩1分、大井町駅徒歩9分、羽田空港から電",
+   "hotelNo": "158576",
+   "name": "B&Bなごみ",
+   "lat": 35.78554,
+   "lng": 139.67842040000005,
+   "station": "蓮根",
+   "review_avg": 3.79,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/158576/158576.jpg",
+   "price": 11265,
+   "room": "東南角のダブルベッドルーム",
+   "plan": "ダブル 東南角部屋 素泊まり シングルユース 28日前予約取消不能割引",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=169676&f_syu=113012&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6653464"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=158576&f_syu=wc_&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6691992"
   },
   {
    "hotelNo": "185694",
@@ -1669,6 +1627,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=142653&f_syu=vipcapnew1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6659540"
   },
   {
+   "hotelNo": "147662",
+   "name": "安心お宿 Tokyo Man 新宿駅南口店",
+   "lat": 35.6893351,
+   "lng": 139.7029496,
+   "station": "新宿",
+   "review_avg": 4.34,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/147662/147662.jpg",
+   "price": 11412,
+   "room": "【上段】カプセル【男性専用】",
+   "plan": "【楽天スーパーSALE】<男性専用>サウナ完備!朝食・夜食・お酒付きスタンダードプラン(12月)",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147662&f_syu=27112024&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6666618"
+  },
+  {
    "hotelNo": "203909",
    "name": "HANANOSATO池袋 ^",
    "lat": 35.740501,
@@ -1678,9 +1650,23 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/203909/203909.jpg",
    "price": 11484,
    "room": "スタンダードルーム",
-   "plan": "HANANOSATO池袋四人部屋206",
+   "plan": "HANANOSATO池袋四人部屋202",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=203909&f_syu=1795956_4&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6686391"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=203909&f_syu=1795943_4&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6686388"
+  },
+  {
+   "hotelNo": "562",
+   "name": "住庄ほてる",
+   "lat": 35.68550584,
+   "lng": 139.7792397,
+   "station": "人形町",
+   "review_avg": 4.19,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/562/562.jpg",
+   "price": 11550,
+   "room": "シングル ■禁煙■",
+   "plan": "気ままに東京散策プラン■禁煙室限定■ ☆湯殿利用OK☆",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=562&f_syu=singlens&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3408657"
   },
   {
    "hotelNo": "135362",
@@ -1711,6 +1697,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191877&f_syu=sleep1_p&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5945759"
   },
   {
+   "hotelNo": "169676",
+   "name": "マーベラス東大井 ^",
+   "lat": 35.6050526,
+   "lng": 139.74165,
+   "station": "鮫洲",
+   "review_avg": 4.29,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/169676/169676.jpg",
+   "price": 11797,
+   "room": "スタンダードルーム",
+   "plan": "【楽天スーパーSALE】202号室/鮫洲駅徒歩1分、大井町駅徒歩9分、羽田空港から電",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=169676&f_syu=113008&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6653466"
+  },
+  {
    "hotelNo": "149006",
    "name": "COMMUN SHIBUYA(コミュン 渋谷)",
    "lat": 35.65500090502497,
@@ -1733,10 +1733,10 @@
    "review_avg": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202419/202419.jpg",
    "price": 12000,
-   "room": "女性専用ドミトリー(禁煙)",
-   "plan": "NEWOPENお得なセール★高田馬場駅近・快適な客室&全室Wi-Fi完備【素泊まり】",
+   "room": "男性専用ドミトリー(禁煙)",
+   "plan": "",
    "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202419&f_syu=002&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6632005"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=202419&f_syu=001&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "192379",
@@ -1779,6 +1779,20 @@
    "plan": "【角部屋確約!】都内で体験ホテルキャンプ! 人工芝で自然を再現・テント完備・マットレス完備【駅近】",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147621&f_syu=kincw&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6590372"
+  },
+  {
+   "hotelNo": "54308",
+   "name": "旅館 山水荘<東京都>",
+   "lat": 35.62462794,
+   "lng": 139.7265077,
+   "station": "五反田",
+   "review_avg": 5.0,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/54308/54308.jpg",
+   "price": 12500,
+   "room": "【禁煙】和室6畳バストイレ付き",
+   "plan": "",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=54308&f_syu=123ab&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
    "hotelNo": "181509",
@@ -1851,6 +1865,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=181688&f_syu=newdouble&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4929253"
   },
   {
+   "hotelNo": "136278",
+   "name": "東横INN品川港南口天王洲アイル",
+   "lat": 35.62195383,
+   "lng": 139.7485671,
+   "station": "天王洲アイル",
+   "review_avg": 4.16,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/136278/136278.jpg",
+   "price": 12980,
+   "room": "喫煙シングル",
+   "plan": "★【無料の元気朝食付】いつでも安心価格♪ビジネス・レジャーに! 喫煙シングル",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=136278&f_syu=s&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2726434"
+  },
+  {
    "hotelNo": "101",
    "name": "シティホテル弘城",
    "lat": 35.5633271,
@@ -1893,6 +1921,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=176786&f_syu=moderate02&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4891929"
   },
   {
+   "hotelNo": "2447",
+   "name": "ダイヤモンドホテル",
+   "lat": 35.68550208,
+   "lng": 139.7423456,
+   "station": "半蔵門",
+   "review_avg": 4.02,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/2447/2447.jpg",
+   "price": 13000,
+   "room": "★リニューアル禁煙★シングルルーム",
+   "plan": "【改装シングル】15時IN〜翌10時OUTプラン♪A",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=2447&f_syu=nsnpack&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4757363"
+  },
+  {
    "hotelNo": "10988",
    "name": "ホテルカデンツァ東京",
    "lat": 35.75601588,
@@ -1905,34 +1947,6 @@
    "plan": "【早割り】30日前割引 食事なしプラン",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=10988&f_syu=202&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5095529"
-  },
-  {
-   "hotelNo": "29230",
-   "name": "赤羽プラザホテル",
-   "lat": 35.77771339,
-   "lng": 139.7224824,
-   "station": "赤羽",
-   "review_avg": 3.75,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29230/29230.jpg",
-   "price": 13200,
-   "room": "★喫煙★ コンパクトツイン(13平米)",
-   "plan": "◎ネット割◎ 現金特価プラン 【クレジットカード決済不可】",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=29230&f_syu=ta&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3168638"
-  },
-  {
-   "hotelNo": "181376",
-   "name": "L stay&grow南砂町",
-   "lat": 35.66899921839702,
-   "lng": 139.8348481754064,
-   "station": "南砂町",
-   "review_avg": 4.46,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/181376/181376.jpg",
-   "price": 13500,
-   "room": "禁煙ダブル",
-   "plan": "【14%OFF】【楽天スーパーSALE】シンプルステイプラン<素泊>",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=181376&f_syu=dba&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6005704"
   },
   {
    "hotelNo": "107898",
@@ -1958,9 +1972,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/16477/16477.jpg",
    "price": 13500,
    "room": "シングルセミダブル禁煙",
-   "plan": "",
+   "plan": "☆禁煙プラン☆",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=16477&f_syu=sw&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=16477&f_syu=sw&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6006595"
   },
   {
    "hotelNo": "11067",
@@ -2005,6 +2019,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=802&f_syu=sdb_2026&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6676328"
   },
   {
+   "hotelNo": "188858",
+   "name": "冠京ホテル",
+   "lat": 35.7002765,
+   "lng": 139.7044302,
+   "station": "新大久保",
+   "review_avg": null,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188858/188858.jpg",
+   "price": 13699,
+   "room": "302 ツインルーム",
+   "plan": "",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188858&f_syu=1026512150&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
    "hotelNo": "172173",
    "name": "ホテル アメジスト",
    "lat": 35.7345693,
@@ -2013,24 +2041,10 @@
    "review_avg": 3.66,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/172173/172173.jpg",
    "price": 13800,
-   "room": "【喫煙】ダブルルーム",
+   "room": "【禁煙】ダブルルーム",
    "plan": "チェックイン18時シンプル素泊まりプラン♪ レイトチェックイン",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172173&f_syu=ds&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5718548"
-  },
-  {
-   "hotelNo": "74604",
-   "name": "お茶の水ホテル昇龍館",
-   "lat": 35.69560982,
-   "lng": 139.762849,
-   "station": "御茶ノ水",
-   "review_avg": 4.56,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/74604/74604.jpg",
-   "price": 13860,
-   "room": "【禁煙】和室シングル9平米",
-   "plan": "<特日限定・事前カード決済>1週間前キャンセルポリシー【シンプルステイプラン】和朝食無料&大浴場付",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=74604&f_syu=was-a-ns&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6262046"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172173&f_syu=dn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5718548"
   },
   {
    "hotelNo": "185680",
@@ -2045,6 +2059,20 @@
    "plan": "【Cherry】自分のお家に帰ってきたような心地よさを感じてください。無料朝食付きになりました!",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=185680&f_syu=427260_2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5644330"
+  },
+  {
+   "hotelNo": "191518",
+   "name": "アーヴェストホテル蒲田",
+   "lat": 35.5635786,
+   "lng": 139.7168168,
+   "station": "蒲田",
+   "review_avg": 3.97,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191518/191518.jpg",
+   "price": 13965,
+   "room": "【禁煙】ダブル:シモンズ社製ベッド<独立洗面台付>18平米",
+   "plan": "【楽天スーパーSALE】【 さき楽28 】駅近・徒歩1分!観光&ビジネスの拠点に最適/朝食付",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191518&f_syu=w2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6663646"
   },
   {
    "hotelNo": "197682",
@@ -2075,6 +2103,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=28259&f_syu=cs&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
+   "hotelNo": "183229",
+   "name": "はとやホテル",
+   "lat": 35.7345827,
+   "lng": 139.7080144,
+   "station": "池袋",
+   "review_avg": 4.44,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/183229/183229.jpg",
+   "price": 14000,
+   "room": "シングル",
+   "plan": "",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=183229&f_syu=a1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
    "hotelNo": "5385",
    "name": "グランパークホテル パネックス東京",
    "lat": 35.56323459,
@@ -2083,10 +2125,38 @@
    "review_avg": 3.9,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5385/5385.jpg",
    "price": 14100,
-   "room": "【禁煙】シングルルーム【全室Wi-Fi接続無料】",
+   "room": "【喫煙】シングルルーム【全室Wi-Fi接続無料】",
    "plan": "【当日現金支払い限定】現金だけの価格でお得に!素泊まり◆JR蒲田駅徒歩2分◆",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=5385&f_syu=snb1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6340585"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=5385&f_syu=sb1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6340585"
+  },
+  {
+   "hotelNo": "90",
+   "name": "ホテルたてしな",
+   "lat": 35.69228375,
+   "lng": 139.7089926,
+   "station": "新宿三丁目",
+   "review_avg": 3.78,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/90/90.jpg",
+   "price": 14108,
+   "room": "禁煙室・別館シングルB+全室LAN",
+   "plan": "早目の予約・早期予約21",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=90&f_syu=nosmsb&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=1495005"
+  },
+  {
+   "hotelNo": "187407",
+   "name": "ホテルB4T赤羽",
+   "lat": 35.776903,
+   "lng": 139.7209181,
+   "station": "赤羽",
+   "review_avg": 4.35,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/187407/187407.jpg",
+   "price": 14280,
+   "room": "【禁煙】シングル 1名利用",
+   "plan": "【6%OFF】【楽天スーパーSALE】【朝食なし】お得に泊まろう★B4Tスマートステイ",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=187407&f_syu=ns&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5805376"
   },
   {
    "hotelNo": "183334",
@@ -2117,6 +2187,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=17506&f_syu=kkrnewme&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5906751"
   },
   {
+   "hotelNo": "137500",
+   "name": "FIRST CABIN(ファーストキャビン) 羽田ターミナル1",
+   "lat": 35.54881854,
+   "lng": 139.7838476,
+   "station": "羽田空港",
+   "review_avg": 3.75,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/137500/137500.jpg",
+   "price": 14300,
+   "room": "【男性専用】ビジネスクラスキャビン",
+   "plan": "【入室19時〜/素泊まり】_羽田空港第1ターミナル直結_大浴場、ワーキングスペース完備",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=137500&f_syu=bcm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5860897"
+  },
+  {
    "hotelNo": "902",
    "name": "ホテル機山館",
    "lat": 35.70784725,
@@ -2131,20 +2215,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=902&f_syu=sno&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6397439"
   },
   {
-   "hotelNo": "188858",
-   "name": "冠京ホテル",
-   "lat": 35.7002765,
-   "lng": 139.7044302,
-   "station": "新大久保",
-   "review_avg": null,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188858/188858.jpg",
-   "price": 14412,
-   "room": "202 ダブルルーム",
-   "plan": "",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188858&f_syu=1026509024&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
-  },
-  {
    "hotelNo": "171752",
    "name": "Grapehouse Koenji ^",
    "lat": 35.7135103,
@@ -2157,20 +2227,6 @@
    "plan": "個室【only for women】",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=171752&f_syu=261602_2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5532671"
-  },
-  {
-   "hotelNo": "191518",
-   "name": "アーヴェストホテル蒲田",
-   "lat": 35.5635786,
-   "lng": 139.7168168,
-   "station": "蒲田",
-   "review_avg": 3.97,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/191518/191518.jpg",
-   "price": 14440,
-   "room": "【禁煙/線路側】ダブル:シモンズ社製ベッド<16平米>",
-   "plan": "【楽天スーパーSALE】【 さき楽28 】駅近・徒歩1分!観光&ビジネスの拠点に最適/朝食付",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=191518&f_syu=w3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6663646"
   },
   {
    "hotelNo": "187581",
@@ -2215,76 +2271,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135981&f_syu=4700w&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5793439"
   },
   {
-   "hotelNo": "20609",
-   "name": "東京ビュック",
-   "lat": 35.6588366,
-   "lng": 139.7786908,
-   "station": "勝どき",
-   "review_avg": 3.88,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/20609/20609.jpg",
-   "price": 14850,
-   "room": "シングル事前決済(禁煙)",
-   "plan": "【事前決済限定】禁煙 シングルプラン",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=20609&f_syu=zisensn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6357150"
-  },
-  {
-   "hotelNo": "183845",
-   "name": "ナインアワーズウーマン新宿",
-   "lat": 35.69032904192686,
-   "lng": 139.70822112457392,
-   "station": "新宿三丁目",
-   "review_avg": 3.78,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/183845/183845.jpg",
-   "price": 14928,
-   "room": "女性向けカプセル+睡眠レポート(いびき・無呼吸など)",
-   "plan": "睡眠解析付・返金不可・オンライン決済プラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=183845&f_syu=sf1_pax&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916525"
-  },
-  {
-   "hotelNo": "2447",
-   "name": "ダイヤモンドホテル",
-   "lat": 35.68550208,
-   "lng": 139.7423456,
-   "station": "半蔵門",
-   "review_avg": 4.02,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/2447/2447.jpg",
-   "price": 15000,
-   "room": "★リニューアル禁煙★シングルルーム",
-   "plan": "【改装シングル】15時IN〜翌10時OUTプラン♪A",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=2447&f_syu=nsnpack&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4757363"
-  },
-  {
-   "hotelNo": "10665",
-   "name": "ホテルバー グランティオス",
-   "lat": 35.58915702,
-   "lng": 139.7302477,
-   "station": "大森",
-   "review_avg": 4.2,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/10665/10665.jpg",
-   "price": 15200,
-   "room": "Dtype ダブル",
-   "plan": "【楽天スーパーSALE】【早期割】28日前の予約でおトクにステイ♪ (素泊り)",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=10665&f_syu=dtypedoubl&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6647931"
-  },
-  {
-   "hotelNo": "193381",
-   "name": "アパホテル〈大森駅前東〉",
-   "lat": 35.5864558,
-   "lng": 139.7299845,
-   "station": "大森",
-   "review_avg": 4.16,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/193381/193381.jpg",
-   "price": 15210,
-   "room": "スタンダードルーム 1名利用 全室禁煙",
-   "plan": "【素泊まり・事前決済限定】1秒チェックインにおすすめ!",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=193381&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6129055"
-  },
-  {
    "hotelNo": "168747",
    "name": "UNPLAN Shinjuku",
    "lat": 35.6931349,
@@ -2311,20 +2297,6 @@
    "plan": "【早期予約30】30日前までのご予約でお得 / 素泊まり",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197075&f_syu=s1sn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6273485"
-  },
-  {
-   "hotelNo": "74696",
-   "name": "ホテルマイステイズ蒲田",
-   "lat": 35.56002547133279,
-   "lng": 139.71593406919988,
-   "station": "蒲田",
-   "review_avg": 3.81,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/74696/74696.jpg",
-   "price": 15300,
-   "room": "【禁煙】エコノミーセミダブル(13平米/ベッド幅122cm)",
-   "plan": "【早期割28/素泊まり】早期予約でオトクな価格!※27日前から返金不可",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=74696&f_syu=sians&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4322668"
   },
   {
    "hotelNo": "18449",
@@ -2355,6 +2327,34 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=20608&f_syu=s2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
+   "hotelNo": "108349",
+   "name": "東横INN羽田空港2",
+   "lat": 35.55205871,
+   "lng": 139.7415927,
+   "station": "大鳥居",
+   "review_avg": 4.11,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/108349/108349.jpg",
+   "price": 15400,
+   "room": "禁煙ツイン",
+   "plan": "★【無料の元気朝食付】いつでも安心価格♪ビジネス・レジャーに! 禁煙ツイン 羽田空港へ無料送迎あり",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=108349&f_syu=tk&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2691931"
+  },
+  {
+   "hotelNo": "74604",
+   "name": "お茶の水ホテル昇龍館",
+   "lat": 35.69560982,
+   "lng": 139.762849,
+   "station": "御茶ノ水",
+   "review_avg": 4.56,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/74604/74604.jpg",
+   "price": 15400,
+   "room": "【禁煙】和室シングル11平米",
+   "plan": "<特日限定・事前カード決済>1週間前キャンセルポリシー【シンプルステイプラン】和朝食無料&大浴場付",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=74604&f_syu=was-b-ns&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6262046"
+  },
+  {
    "hotelNo": "149368",
    "name": "IMANO TOKYO HOSTEL",
    "lat": 35.69362153330812,
@@ -2381,20 +2381,6 @@
    "plan": "★素泊りプラン★",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=1815&f_syu=sak&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5296680"
-  },
-  {
-   "hotelNo": "167615",
-   "name": "Numero Uno Tokyo",
-   "lat": 35.55359172868111,
-   "lng": 139.73550708650816,
-   "station": "大鳥居",
-   "review_avg": 3.8,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167615/167615.jpg",
-   "price": 15642,
-   "room": "エコノミーダブルルーム(203)",
-   "plan": "【早割30日】羽田空港(HND)直通|大鳥居駅徒歩6分|キッチン・WiFi完備|長期滞在歓迎",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167615&f_syu=dbl203&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6293672"
   },
   {
    "hotelNo": "1420",
@@ -2447,10 +2433,10 @@
    "review_avg": 4.27,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/49336/49336.jpg",
    "price": 15800,
-   "room": "ツインルーム【禁煙】",
-   "plan": "ツインルームプラン(禁煙)",
+   "room": "ツインルーム【喫煙可】",
+   "plan": "ツインルームプラン(喫煙可)",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=49336&f_syu=regular1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5807013"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=49336&f_syu=regular12&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5807015"
   },
   {
    "hotelNo": "192884",
@@ -2467,6 +2453,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=192884&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6063580"
   },
   {
+   "hotelNo": "129632",
+   "name": "アパホテル〈人形町駅北〉",
+   "lat": 35.68827226,
+   "lng": 139.7816116,
+   "station": "人形町",
+   "review_avg": 4.13,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/129632/129632.jpg",
+   "price": 15840,
+   "room": "○シングル禁煙室○",
+   "plan": "【素泊まり・事前決済限定】1秒チェックインにおすすめ!",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=129632&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5198257"
+  },
+  {
    "hotelNo": "179301",
    "name": "アパホテル〈大森駅前〉",
    "lat": 35.5894151,
@@ -2481,18 +2481,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179301&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5124653"
   },
   {
-   "hotelNo": "184276",
-   "name": "アパホテル〈羽田空港 穴守稲荷駅前〉(旧羽田 穴守稲荷駅前)",
-   "lat": 35.549248,
-   "lng": 139.7470271,
-   "station": "穴守稲荷",
-   "review_avg": 4.25,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/184276/184276.jpg",
+   "hotelNo": "193381",
+   "name": "アパホテル〈大森駅前東〉",
+   "lat": 35.5864558,
+   "lng": 139.7299845,
+   "station": "大森",
+   "review_avg": 4.16,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/193381/193381.jpg",
    "price": 15840,
-   "room": "□□ 禁煙室 □□ シングル",
+   "room": "スタンダードルーム 1名利用 全室禁煙",
    "plan": "【素泊まり・事前決済限定】1秒チェックインにおすすめ!",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=184276&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5483516"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=193381&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6129055"
   },
   {
    "hotelNo": "180334",
@@ -2549,20 +2549,6 @@
    "plan": "<ドミトリー>ポイント5%!スタンダードプラン|渋谷近くでお得にステイ(素泊まり)",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188439&f_syu=222&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5908141"
-  },
-  {
-   "hotelNo": "146557",
-   "name": "THE HOTEL SHINBASHI(ザ ホテル新橋)",
-   "lat": 35.66414353746907,
-   "lng": 139.75728798895491,
-   "station": "新橋",
-   "review_avg": 3.85,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/146557/146557.jpg",
-   "price": 16650,
-   "room": "スタンダードルーム(喫煙可能)【ルームシアター見放題】",
-   "plan": "【楽天スーパーSALE】■【15時~10時】≪素泊まりプラン≫◇スタンダードルーム◇",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=146557&f_syu=a1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6644272"
   },
   {
    "hotelNo": "184462",
@@ -2635,6 +2621,34 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=31951&f_syu=sglk2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6677445"
   },
   {
+   "hotelNo": "172984",
+   "name": "新橋アーバンホテル",
+   "lat": 35.6672193,
+   "lng": 139.75526079999997,
+   "station": "新橋",
+   "review_avg": 4.26,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/172984/172984.jpg",
+   "price": 18400,
+   "room": "★禁煙シングル1★",
+   "plan": "【素泊まり】スタンダードプラン",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172984&f_syu=ns&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4432247"
+  },
+  {
+   "hotelNo": "146557",
+   "name": "THE HOTEL SHINBASHI(ザ ホテル新橋)",
+   "lat": 35.66414353746907,
+   "lng": 139.75728798895491,
+   "station": "新橋",
+   "review_avg": 3.85,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/146557/146557.jpg",
+   "price": 18450,
+   "room": "コンフォートルーム(喫煙可能)【ルームシアター見放題】",
+   "plan": "【楽天スーパーSALE】■【15時~10時】≪素泊まりプラン≫◇コンフォートルーム◇",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=146557&f_syu=b1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6644273"
+  },
+  {
    "hotelNo": "1746",
    "name": "the b 三軒茶屋(ザビー さんげんぢゃや)",
    "lat": 35.64524356,
@@ -2649,34 +2663,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=1746&f_syu=scs&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6652144"
   },
   {
-   "hotelNo": "27747",
-   "name": "フレックステイイン白金",
-   "lat": 35.64473396,
-   "lng": 139.724621,
-   "station": "広尾",
-   "review_avg": 4.28,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/27747/27747.jpg",
-   "price": 18690,
-   "room": "スタンダードセミダブル【喫煙】",
-   "plan": "【ベストレート/素泊まり】 渋谷・恵比寿・目黒・田町エリアでの直前予約に!",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=27747&f_syu=sw2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3264418"
-  },
-  {
-   "hotelNo": "29186",
-   "name": "全国町村会館 運営 帝国ホテルグループ",
-   "lat": 35.67874449,
-   "lng": 139.7420709,
-   "station": "永田町",
-   "review_avg": 4.57,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29186/29186.jpg",
-   "price": 18810,
-   "room": "【喫煙】シングルA(18平米)☆",
-   "plan": "【楽天スーパーSALE】【お部屋代のみ】朝食が不要なビジネス利用や1人旅にお勧め",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=29186&f_syu=sa&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6672366"
-  },
-  {
    "hotelNo": "147727",
    "name": "京王プレッソイン赤坂",
    "lat": 35.67140582786867,
@@ -2686,9 +2672,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/147727/147727.jpg",
    "price": 18924,
    "room": "リニューアルダブルルーム1名【禁煙|12平米】",
-   "plan": "【5%OFF】【楽天スーパーSALE】素泊まり|都会を満喫!千代田線「赤坂駅」より徒歩3分!",
+   "plan": "<事前決済で5%OFF | 素泊まり>都心での快適な滞在が魅力!千代田線「赤坂駅」より徒歩3分!",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147727&f_syu=aspdn1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6068896"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147727&f_syu=aspdn1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6068808"
   },
   {
    "hotelNo": "145305",
@@ -2719,20 +2705,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167278&f_syu=cabinmu&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5647559"
   },
   {
-   "hotelNo": "172984",
-   "name": "新橋アーバンホテル",
-   "lat": 35.6672193,
-   "lng": 139.75526079999997,
-   "station": "新橋",
-   "review_avg": 4.26,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/172984/172984.jpg",
-   "price": 19400,
-   "room": "★禁煙セミダブル★",
-   "plan": "【素泊まり】スタンダードプラン",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172984&f_syu=nsw&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4432247"
-  },
-  {
    "hotelNo": "2533",
    "name": "都市センターホテル(リーガロイヤルホテルグループ)",
    "lat": 35.6811858,
@@ -2759,6 +2731,20 @@
    "plan": "◇素泊まり◇【オンライン決済限定】返金不可プラン",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=168701&f_syu=roh&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4878326"
+  },
+  {
+   "hotelNo": "29186",
+   "name": "全国町村会館 運営 帝国ホテルグループ",
+   "lat": 35.67874449,
+   "lng": 139.7420709,
+   "station": "永田町",
+   "review_avg": 4.57,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/29186/29186.jpg",
+   "price": 19760,
+   "room": "【禁煙】シングルB (20平米)",
+   "plan": "【楽天スーパーSALE】【お部屋代のみ】朝食が不要なビジネス利用や1人旅にお勧め",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=29186&f_syu=sbns&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6672366"
   },
   {
    "hotelNo": "163072",
@@ -2817,6 +2803,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=178375&f_syu=11121&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5865513"
   },
   {
+   "hotelNo": "172074",
+   "name": "KOKO HOTEL 新橋御成門",
+   "lat": 35.66089444905808,
+   "lng": 139.75442977116393,
+   "station": "御成門",
+   "review_avg": 4.3,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/172074/172074.jpg",
+   "price": 20070,
+   "room": "◇禁煙 スタンダードシングル【13平米】",
+   "plan": "早割30プラン【早めの予約でお得に利用♪】",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172074&f_syu=sn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4407316"
+  },
+  {
    "hotelNo": "177460",
    "name": "赤坂アーバンホテル アネックス",
    "lat": 35.6709906,
@@ -2845,34 +2845,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=162999&f_syu=sn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6073905"
   },
   {
-   "hotelNo": "147585",
-   "name": "アパホテル〈神田神保町駅東〉",
-   "lat": 35.69460138363245,
-   "lng": 139.76217475274393,
-   "station": "小川町",
-   "review_avg": 4.24,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/147585/147585.jpg",
-   "price": 20349,
-   "room": "□禁煙室□シングル",
-   "plan": "【楽天スーパーSALE】【ロングステイ】15時チェックイン〜翌12時チェックアウト 最大21時間滞在",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147585&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6675059"
-  },
-  {
-   "hotelNo": "41704",
-   "name": "東急ステイ目黒・祐天寺",
-   "lat": 35.63607291,
-   "lng": 139.6906214,
-   "station": "祐天寺",
-   "review_avg": 4.3,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/41704/41704.jpg",
-   "price": 20608,
-   "room": "コンフォートダブル <洗濯乾燥機・ミニキッチン> 1〜2名",
-   "plan": "【さき楽28】28日前までの予約がお得な早期割プラン!充実設備で快適ステイ【1名】(素泊)",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=41704&f_syu=cfdbl12&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6044243"
-  },
-  {
    "hotelNo": "70852",
    "name": "スーパーホテル新橋・烏森口",
    "lat": 35.66250503,
@@ -2885,20 +2857,6 @@
    "plan": "【5%OFF】【楽天スーパーSALE】期間限定セールプラン☆朝食ビュッフェ付",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=70852&f_syu=k2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5239837"
-  },
-  {
-   "hotelNo": "172074",
-   "name": "KOKO HOTEL 新橋御成門",
-   "lat": 35.66089444905808,
-   "lng": 139.75442977116393,
-   "station": "御成門",
-   "review_avg": 4.3,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/172074/172074.jpg",
-   "price": 20970,
-   "room": "◇禁煙 スタンダードシングル【13平米】",
-   "plan": "早割30プラン【早めの予約でお得に利用♪】",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=172074&f_syu=sn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4407316"
   },
   {
    "hotelNo": "149347",
@@ -2943,6 +2901,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=8290&f_syu=san&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=1434888"
   },
   {
+   "hotelNo": "41704",
+   "name": "東急ステイ目黒・祐天寺",
+   "lat": 35.63607291,
+   "lng": 139.6906214,
+   "station": "祐天寺",
+   "review_avg": 4.3,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/41704/41704.jpg",
+   "price": 21896,
+   "room": "コンフォートダブル <洗濯乾燥機・ミニキッチン> 1〜2名",
+   "plan": "【さき楽28】28日前までの予約がお得な早期割プラン!充実設備で快適ステイ【1名】(素泊)",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=41704&f_syu=cfdbl12&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6044243"
+  },
+  {
    "hotelNo": "56917",
    "name": "ホテルマイステイズ御茶ノ水コンファレンスセンター",
    "lat": 35.69729034,
@@ -2955,20 +2927,6 @@
    "plan": "【早期割28/素泊まり】早期予約でオトクな価格!※27日前から返金不可",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=56917&f_syu=m1b&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6019141"
-  },
-  {
-   "hotelNo": "198421",
-   "name": "ホテル オリエンタル エクスプレス 銀座ウエスト",
-   "lat": 35.66480749999999,
-   "lng": 139.7562289,
-   "station": "新橋",
-   "review_avg": 3.92,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/198421/198421.jpg",
-   "price": 21941,
-   "room": "【禁煙】オリエンタルシングル(12.7平米)",
-   "plan": "【オンライン決済限定】返金不可プラン|新橋駅徒歩4分 [素泊まり]",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=198421&f_syu=orientals&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6457971"
   },
   {
    "hotelNo": "74635",
@@ -2985,20 +2943,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=74635&f_syu=stn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3145302"
   },
   {
-   "hotelNo": "139857",
-   "name": "ROPPONGI HOTEL S(六本木 ホテル S)",
-   "lat": 35.66036448791601,
-   "lng": 139.7246644397499,
-   "station": "六本木",
-   "review_avg": 4.35,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/139857/139857.jpg",
-   "price": 22000,
-   "room": "【スタンダード】【禁煙】ダブル",
-   "plan": "シンプルステイ(素泊まり)〜人混みから離れたスモールラグジュアリーホテル〜",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=139857&f_syu=dbl20&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4749245"
-  },
-  {
    "hotelNo": "5531",
    "name": "ホテルサーブ渋谷",
    "lat": 35.65087664,
@@ -3007,10 +2951,10 @@
    "review_avg": 3.94,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5531/5531.jpg",
    "price": 22000,
-   "room": "□禁煙セミダブル",
+   "room": "■ セミダブル喫煙可",
    "plan": "【早期限定】 ☆ アーリー14日前プラン ☆ 駅チカ5秒のホテル・翌朝11時チェックアウト・素泊まり",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=5531&f_syu=nssd&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2323828"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=5531&f_syu=sd2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2323828"
   },
   {
    "hotelNo": "180720",
@@ -3069,6 +3013,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179594&f_syu=001&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6646652"
   },
   {
+   "hotelNo": "198421",
+   "name": "ホテル オリエンタル エクスプレス 銀座ウエスト",
+   "lat": 35.66480749999999,
+   "lng": 139.7562289,
+   "station": "新橋",
+   "review_avg": 3.92,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/198421/198421.jpg",
+   "price": 22785,
+   "room": "【禁煙】オリエンタルシングル(12.7平米)",
+   "plan": "【オンライン決済限定】返金不可プラン|新橋駅徒歩4分 [素泊まり]",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=198421&f_syu=orientals&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6457971"
+  },
+  {
    "hotelNo": "184642",
    "name": "ホテル ダイヤモンド",
    "lat": 35.65913,
@@ -3081,6 +3039,20 @@
    "plan": "18時チェックイン素泊まりプラン!レイトチェックイン",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=184642&f_syu=01&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5568198"
+  },
+  {
+   "hotelNo": "166349",
+   "name": "ザ ミレニアルズ渋谷(THE MILLENNIALS)",
+   "lat": 35.6621966,
+   "lng": 139.6996954,
+   "station": "渋谷",
+   "review_avg": 3.82,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/166349/166349.jpg",
+   "price": 22800,
+   "room": "スマートポッド - 全ての性別",
+   "plan": "【楽天スーパーSALE】スタンダードプラン(素泊まり)|夕方はフリービールをお楽しみください!",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=166349&f_syu=ao&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6673273"
   },
   {
    "hotelNo": "191534",
@@ -3125,20 +3097,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=147101&f_syu=ng&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6656061"
   },
   {
-   "hotelNo": "140984",
-   "name": "相鉄フレッサイン 新橋日比谷口",
-   "lat": 35.66825,
-   "lng": 139.757622,
-   "station": "新橋",
-   "review_avg": 4.07,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/140984/140984.jpg",
-   "price": 23220,
-   "room": "別館シングル☆禁煙☆",
-   "plan": "【30日前の予約でお得にステイ♪】早期割引30(食事なし)",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=140984&f_syu=asn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2880848"
-  },
-  {
    "hotelNo": "186055",
    "name": "ホテルアドネス ^",
    "lat": 35.6663439,
@@ -3167,46 +3125,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=153602&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6679303"
   },
   {
-   "hotelNo": "198392",
-   "name": "虎ノ門ホリックホテル",
-   "lat": 35.6670806,
-   "lng": 139.751702,
-   "station": "虎ノ門",
-   "review_avg": 3.45,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/198392/198392.jpg",
-   "price": 23660,
-   "room": "ダブル(シャワーのみ)",
-   "plan": "【1-2月限定割】30%OFF!今だけ大特価プラン!新橋駅徒歩10分&虎ノ門ヒルズ至近<素泊まり>",
+   "hotelNo": "195013",
+   "name": "フラットK プラム 梅ヶ丘 ^",
+   "lat": 35.654623,
+   "lng": 139.6542664,
+   "station": "梅ヶ丘",
+   "review_avg": null,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/195013/195013.jpg",
+   "price": 24131,
+   "room": "スタンダードルーム",
+   "plan": "B*梅ヶ丘駅から徒歩4分/新宿駅・下北沢まで直通/2名収容/Wi-Fi完備",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=198392&f_syu=001&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6677784"
-  },
-  {
-   "hotelNo": "166349",
-   "name": "ザ ミレニアルズ渋谷(THE MILLENNIALS)",
-   "lat": 35.6621966,
-   "lng": 139.6996954,
-   "station": "渋谷",
-   "review_avg": 3.82,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/166349/166349.jpg",
-   "price": 23750,
-   "room": "スマートポッド - 全ての性別",
-   "plan": "【楽天スーパーSALE】スタンダードプラン(素泊まり)|夕方はフリービールをお楽しみください!",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=166349&f_syu=ao&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6673273"
-  },
-  {
-   "hotelNo": "74698",
-   "name": "京王プレッソイン東京九段下",
-   "lat": 35.69694271,
-   "lng": 139.751911,
-   "station": "九段下",
-   "review_avg": 4.11,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/74698/74698.jpg",
-   "price": 24092,
-   "room": "シングルルーム◆喫煙◆",
-   "plan": "<事前決済で5%OFF | 素泊まり>都心での快適な滞在が魅力!各線「九段下駅」より徒歩2分!",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=74698&f_syu=ssr&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6066944"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=195013&f_syu=1315718_2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6302889"
   },
   {
    "hotelNo": "191669",
@@ -3237,6 +3167,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=193103&f_syu=shibuya001&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6627817"
   },
   {
+   "hotelNo": "41705",
+   "name": "東急ステイ用賀",
+   "lat": 35.62641691,
+   "lng": 139.6335961,
+   "station": "用賀",
+   "review_avg": 4.43,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/41705/41705.jpg",
+   "price": 24564,
+   "room": "禁煙|コンフォートダブル20平米 洗濯乾燥機・ミニキッチン",
+   "plan": "【さき楽28】28日前までの予約がお得なプラン!充実設備で快適ステイ【1名】(素泊)",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=41705&f_syu=rwn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5257124"
+  },
+  {
    "hotelNo": "164802",
    "name": "アパホテル〈飯田橋駅南〉",
    "lat": 35.70030681945715,
@@ -3251,34 +3195,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164802&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6677460"
   },
   {
-   "hotelNo": "165753",
-   "name": "変なホテル東京 浜松町",
-   "lat": 35.6572433,
-   "lng": 139.7564572,
-   "station": "大門",
-   "review_avg": 4.04,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/165753/165753.jpg",
-   "price": 24700,
-   "room": "【LGスタイラールーム】スタンダードセミダブル【全室禁煙】",
-   "plan": "【50%OFF】【楽天スーパーSALE】変なホテル東京浜松町がお得に泊まれる♪ <食事なし>",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=165753&f_syu=2017111301&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5752937"
-  },
-  {
-   "hotelNo": "187369",
-   "name": "フォーレスト本郷 by unito",
-   "lat": 35.7132006,
-   "lng": 139.7583164,
-   "station": "東大前",
-   "review_avg": 4.14,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/187369/187369.jpg",
-   "price": 24770,
-   "room": "スーペリアダブル(喫煙)",
-   "plan": "【素泊まりプラン】 口コミ投稿にご協力ください",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=187369&f_syu=spdouble2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5693570"
-  },
-  {
    "hotelNo": "1177",
    "name": "東京ベイ有明ワシントンホテル",
    "lat": 35.63263993,
@@ -3287,10 +3203,10 @@
    "review_avg": 4.28,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/1177/1177.jpg",
    "price": 24890,
-   "room": "★リニューアル★デラックスシングル",
-   "plan": "【楽天スーパーSALE】リニューアルルーム確約!明るく快適なお部屋でのんびりステイ♪~素泊り~",
+   "room": "フローリング シングル",
+   "plan": "【楽天スーパーSALE】ビジネス・観光拠点に最適♪~素泊り~",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=1177&f_syu=rnewrs3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680391"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=1177&f_syu=flooring&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680393"
   },
   {
    "hotelNo": "185356",
@@ -3302,23 +3218,107 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/185356/185356.jpg",
    "price": 24978,
    "room": "スタンダードルーム",
-   "plan": "シモキタステイ#5【下北沢駅2分☆自然光が入るとても明るいお部屋】街中の完璧な立地【wifi】",
+   "plan": "シモキタステイ#3【下北沢駅2分☆街中満喫お泊り】テラス付リラックスROOM【wifi】",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=185356&f_syu=68573_3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5602377"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=185356&f_syu=65304_3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5602376"
   },
   {
-   "hotelNo": "195013",
-   "name": "フラットK プラム 梅ヶ丘 ^",
-   "lat": 35.654623,
-   "lng": 139.6542664,
-   "station": "梅ヶ丘",
-   "review_avg": null,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/195013/195013.jpg",
-   "price": 26116,
-   "room": "スタンダードルーム",
-   "plan": "C*梅ヶ丘駅から徒歩4分/新宿駅・下北沢まで直通/3名収容/Wi-Fi完備",
+   "hotelNo": "187369",
+   "name": "フォーレスト本郷 by unito",
+   "lat": 35.7132006,
+   "lng": 139.7583164,
+   "station": "東大前",
+   "review_avg": 4.14,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/187369/187369.jpg",
+   "price": 25000,
+   "room": "スーペリアダブル(喫煙)",
+   "plan": "【素泊まりプラン】 口コミ投稿にご協力ください",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=195013&f_syu=1315721_3&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6302888"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=187369&f_syu=spdouble2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5693570"
+  },
+  {
+   "hotelNo": "165753",
+   "name": "変なホテル東京 浜松町",
+   "lat": 35.6572433,
+   "lng": 139.7564572,
+   "station": "大門",
+   "review_avg": 4.04,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/165753/165753.jpg",
+   "price": 25170,
+   "room": "【LGスタイラールーム】スタンダードセミダブル【全室禁煙】",
+   "plan": "【50%OFF】【楽天スーパーSALE】変なホテル東京浜松町がお得に泊まれる♪ <食事なし>",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=165753&f_syu=2017111301&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5752937"
+  },
+  {
+   "hotelNo": "67905",
+   "name": "リッチモンドホテル東京芝",
+   "lat": 35.65685834,
+   "lng": 139.7522737,
+   "station": "浜松町",
+   "review_avg": 4.29,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/67905/67905.jpg",
+   "price": 25300,
+   "room": "☆禁煙☆シングルルーム",
+   "plan": "【楽天スーパーSALE】【素泊り】浜松町・大門・芝公園エリアでベーシックステイプラン",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=67905&f_syu=sn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6667772"
+  },
+  {
+   "hotelNo": "176773",
+   "name": "ファーイーストビレッジホテル東京有明",
+   "lat": 35.64050140453856,
+   "lng": 139.79216620066381,
+   "station": "",
+   "review_avg": 4.18,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/176773/176773.jpg",
+   "price": 25500,
+   "room": "スタンダードダブル【禁煙】",
+   "plan": "【変更返金不可プラン】有明Stayをお得に楽しむ<素泊り>",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=176773&f_syu=da1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6310019"
+  },
+  {
+   "hotelNo": "80760",
+   "name": "住友不動産ホテル ヴィラフォンテーヌ東京神保町",
+   "lat": 35.69702621,
+   "lng": 139.758491,
+   "station": "神保町",
+   "review_avg": 4.13,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/80760/80760.jpg",
+   "price": 26001,
+   "room": "<禁煙>ダブルルーム15平米",
+   "plan": "【楽天スーパーSALE】神保町駅徒歩3分/東京出張・観光に使えるベーシックプラン=素泊り=",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=80760&f_syu=vdn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6660359"
+  },
+  {
+   "hotelNo": "135913",
+   "name": "アパホテル〈東京九段下〉",
+   "lat": 35.6982139,
+   "lng": 139.7494962,
+   "station": "九段下",
+   "review_avg": 4.2,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/135913/135913.jpg",
+   "price": 26248,
+   "room": "シングル □禁煙室□",
+   "plan": "【楽天スーパーSALE】【ロングステイ】15時チェックイン〜翌12時チェックアウト!",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135913&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6675777"
+  },
+  {
+   "hotelNo": "27747",
+   "name": "フレックステイイン白金",
+   "lat": 35.64473396,
+   "lng": 139.724621,
+   "station": "広尾",
+   "review_avg": 4.28,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/27747/27747.jpg",
+   "price": 26250,
+   "room": "スタンダードセミダブル【喫煙】",
+   "plan": "【ベストレート/素泊まり】 渋谷・恵比寿・目黒・田町エリアでの直前予約に!",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=27747&f_syu=sw2&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3264418"
   },
   {
    "hotelNo": "190807",
@@ -3335,20 +3335,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=190807&f_syu=1006093_4&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6061702"
   },
   {
-   "hotelNo": "197443",
-   "name": "フォーポイント フレックス by シェラトン 東京渋谷ウエスト",
-   "lat": 35.6518357,
-   "lng": 139.6861842,
-   "station": "池尻大橋",
-   "review_avg": 3.75,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/197443/197443.jpg",
-   "price": 26730,
-   "room": "◆ダブル",
-   "plan": "【楽天スーパーSALE】【Marriott Bonvoy会員価格対象プラン】素泊まりプラン",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197443&f_syu=tyoswdoub&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6650574"
-  },
-  {
    "hotelNo": "70328",
    "name": "東急ステイ青山プレミア",
    "lat": 35.66907546,
@@ -3361,20 +3347,6 @@
    "plan": "【さき楽28】28日前までの予約がお得な早期割プラン♪外苑前駅より徒歩3分【1名利用】(朝食なし)",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=70328&f_syu=smnsk&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5036850"
-  },
-  {
-   "hotelNo": "178212",
-   "name": "Tabist ホテルニューワシントン 渋谷",
-   "lat": 35.664898,
-   "lng": 139.69407569999998,
-   "station": "渋谷",
-   "review_avg": 3.29,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/178212/178212.jpg",
-   "price": 26980,
-   "room": "【禁煙】ツインルーム",
-   "plan": "【楽天スーパーSALE】【素泊まり】代々木公園駅から徒歩7分!コンビニ徒歩1分◎",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=178212&f_syu=twin_nsm&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6679861"
   },
   {
    "hotelNo": "147557",
@@ -3433,6 +3405,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=68640&f_syu=sn&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2432029"
   },
   {
+   "hotelNo": "197443",
+   "name": "フォーポイント フレックス by シェラトン 東京渋谷ウエスト",
+   "lat": 35.6518357,
+   "lng": 139.6861842,
+   "station": "池尻大橋",
+   "review_avg": 3.75,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/197443/197443.jpg",
+   "price": 27720,
+   "room": "◆ダブル",
+   "plan": "【楽天スーパーSALE】【Marriott Bonvoy会員価格対象プラン】素泊まりプラン",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197443&f_syu=tyoswdoub&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6650574"
+  },
+  {
    "hotelNo": "138039",
    "name": "アパホテル〈渋谷道玄坂上〉",
    "lat": 35.65621967767339,
@@ -3475,20 +3461,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=179471&f_syu=s1&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5698088"
   },
   {
-   "hotelNo": "135913",
-   "name": "アパホテル〈東京九段下〉",
-   "lat": 35.6982139,
-   "lng": 139.7494962,
-   "station": "九段下",
-   "review_avg": 4.2,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/135913/135913.jpg",
-   "price": 28386,
-   "room": "シングル □禁煙室□",
-   "plan": "【楽天スーパーSALE】【ロングステイ】15時チェックイン〜翌12時チェックアウト!",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135913&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6675777"
-  },
-  {
    "hotelNo": "15878",
    "name": "ホテル東京ガーデンパレス",
    "lat": 35.70252299,
@@ -3524,7 +3496,7 @@
    "station": "飯田橋",
    "review_avg": 4.04,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/28095/28095.jpg",
-   "price": 29290,
+   "price": 30240,
    "room": "【禁煙】コンフォートダブル(キッチン付)",
    "plan": "【早期割28/素泊まり】※27日前から返金不可",
    "dorm": false,
@@ -3554,9 +3526,23 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/195932/195932.jpg",
    "price": 31770,
    "room": "スタンダードルーム 1名利用 全室禁煙",
-   "plan": "【ベストレート】55周年記念素泊まりプラン",
+   "plan": "【素泊まり・事前決済限定】1秒チェックインにおすすめ!",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=195932&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6161874"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=195932&f_syu=s1k&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6161882"
+  },
+  {
+   "hotelNo": "391",
+   "name": "ホテルメトロポリタン エドモント",
+   "lat": 35.70062833,
+   "lng": 139.7490639,
+   "station": "飯田橋",
+   "review_avg": 4.54,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/391/391.jpg",
+   "price": 32200,
+   "room": "本館スタンダードクイーン【18平米・禁煙】",
+   "plan": "<2027年1月12日〜>【事前決済】14日前返金不可・チェックアウト10:00(素泊まり)",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=391&f_syu=mstq&f_hi1=2027-01-16&f_hi2=2027-01-17&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6390867"
   }
  ]
 }
