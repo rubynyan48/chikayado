@@ -1,6 +1,6 @@
 {
  "venue": "mizunomori-fukuoka",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "hotels": [
   {
    "hotelNo": "178343",
@@ -11,7 +11,7 @@
    "address": "福岡県福岡市中央区大名1-15-35 大名247ビル 5F‐B",
    "access": "西鉄福岡駅より徒歩にて約5分",
    "station": "西鉄福岡",
-   "min_charge": 2134,
+   "min_charge": 2844,
    "review_avg": 3.58,
    "review_count": 22,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/178343/178343.jpg",
@@ -202,7 +202,7 @@
     "service": 3.65,
     "location": 3.69,
     "room": 3.47,
-    "equipment": 3.4,
+    "equipment": 3.38,
     "bath": 3.42
    },
    "facilities": [
@@ -257,7 +257,7 @@
     "service": 4.38,
     "location": 4.25,
     "room": 4.41,
-    "equipment": 4.33,
+    "equipment": 4.32,
     "bath": 4.37
    },
    "facilities": [
@@ -415,7 +415,7 @@
    "address": "福岡県福岡市中央区今泉1-18-19",
    "access": "西鉄天神駅から徒歩8分",
    "station": "天神",
-   "min_charge": 2772,
+   "min_charge": 3164,
    "review_avg": 4.75,
    "review_count": 12,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/198823/198823.jpg",
@@ -477,7 +477,7 @@
     "service": 4.48,
     "location": 4.61,
     "room": 4.56,
-    "equipment": 4.44,
+    "equipment": 4.48,
     "bath": 4.4
    },
    "facilities": [
@@ -600,17 +600,37 @@
    "plan_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/cHNRi/?f_no=203061&f_flg=PLAN",
    "special": "新築アパートメントホテルが誕生!",
    "ratings": {},
-   "facilities": [],
-   "room_facilities": [],
+   "facilities": [
+    "タオルセットは1泊分のみご準備しております。客室内の洗濯機・浴室乾燥機で再利用をお願いしております。",
+    "禁煙ルーム"
+   ],
+   "room_facilities": [
+    "テレビ",
+    "インターネット接続(無線LAN形式)",
+    "湯沸かしポット",
+    "冷蔵庫",
+    "ドライヤー",
+    "加湿器",
+    "個別空調",
+    "洗浄機付トイレ",
+    "ボディーソープ",
+    "シャンプー",
+    "コンディショナー",
+    "ハミガキセット",
+    "タオル",
+    "バスタオル",
+    "スリッパ",
+    "電子レンジ(一部・要予約)"
+   ],
    "bath_type": "",
    "checkin": "15:00",
    "checkout": "10:00",
    "last_checkin": "22:00",
    "rooms": 26,
-   "smoking": "",
+   "smoking": "全館禁煙",
    "daiyoku": false,
    "onsen": false,
-   "kinen_room": false
+   "kinen_room": true
   },
   {
    "hotelNo": "171975",
@@ -621,7 +641,7 @@
    "address": "福岡県福岡市中央区天神2-6-16",
    "access": "地下鉄空港線 天神駅より徒歩にて約5分",
    "station": "天神",
-   "min_charge": 6450,
+   "min_charge": 7090,
    "review_avg": 4.37,
    "review_count": 1032,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/171975/171975.jpg",
@@ -632,7 +652,7 @@
     "service": 4.39,
     "location": 4.36,
     "room": 4.48,
-    "equipment": 4.35,
+    "equipment": 4.34,
     "bath": 4.38
    },
    "facilities": [
@@ -705,7 +725,7 @@
     "service": 3,
     "location": 3.71,
     "room": 3.38,
-    "equipment": 3.14,
+    "equipment": 3.1,
     "bath": 2.95
    },
    "facilities": [
@@ -831,7 +851,7 @@
     "service": 3.03,
     "location": 3.31,
     "room": 3.08,
-    "equipment": 3.13,
+    "equipment": 3.08,
     "bath": 2.94
    },
    "facilities": [],
@@ -868,7 +888,7 @@
    "address": "福岡県福岡市中央区大名1-3-40",
    "access": "「赤坂駅」より徒歩約5分。「天神駅」より徒歩約14分。",
    "station": "西鉄福岡",
-   "min_charge": 3500,
+   "min_charge": 3750,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202796/202796.jpg",
@@ -1245,7 +1265,7 @@
     "service": 4.3,
     "location": 4.26,
     "room": 4.19,
-    "equipment": 4.22,
+    "equipment": 4.23,
     "bath": 4.17
    },
    "facilities": [
@@ -1345,7 +1365,7 @@
     "service": 3.95,
     "location": 3.97,
     "room": 3.88,
-    "equipment": 3.85,
+    "equipment": 3.86,
     "bath": 3.8
    },
    "facilities": [
@@ -1497,7 +1517,7 @@
    "address": "福岡県福岡市中央区大名2-6-50 福岡大名ガーデンシティ",
    "access": "地下鉄空港線「天神駅」から徒歩5分 または 「福岡空港」からお車にて約15分",
    "station": "天神",
-   "min_charge": 56082,
+   "min_charge": 59034,
    "review_avg": 4.84,
    "review_count": 50,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/187405/187405.jpg",
