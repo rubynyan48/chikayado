@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "checkin": "2027-01-11",
  "hotels": [
   {
@@ -26,9 +26,9 @@
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/135947/135947.jpg",
    "price": 2900,
    "room": "シングルルーム",
-   "plan": "自分で用意 素泊まりプラン",
+   "plan": "「事前カード決済限定」自分で用意 素泊まりプラン",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135947&f_syu=s&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2538193"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=135947&f_syu=s&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=2733641"
   },
   {
    "hotelNo": "111221",
@@ -43,6 +43,20 @@
    "plan": "",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=111221&f_syu=miyako&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
+  },
+  {
+   "hotelNo": "160802",
+   "name": "カプセルプラス横浜 サウナ&カプセル",
+   "lat": 35.4663773,
+   "lng": 139.6177487,
+   "station": "横浜",
+   "review_avg": 3.7,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/160802/160802.jpg",
+   "price": 3143,
+   "room": "女性用カプセルルーム 禁煙(割引)",
+   "plan": "返金不可・オンライン決済プラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=160802&f_syu=f02_pax&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916517"
   },
   {
    "hotelNo": "153313",
@@ -66,25 +80,11 @@
    "station": "関内",
    "review_avg": 3.78,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/188098/188098.jpg",
-   "price": 3895,
-   "room": "【禁煙】ベーシック女性専用",
-   "plan": "【楽天スーパーSALE】【女性専用】素泊まり(通年)",
+   "price": 3705,
+   "room": "【禁煙】ベーシック男性専用",
+   "plan": "【楽天スーパーSALE】【男性専用】素泊まり(通年)",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188098&f_syu=wobasic&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680140"
-  },
-  {
-   "hotelNo": "160802",
-   "name": "カプセルプラス横浜 サウナ&カプセル",
-   "lat": 35.4663773,
-   "lng": 139.6177487,
-   "station": "横浜",
-   "review_avg": 3.7,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/160802/160802.jpg",
-   "price": 3929,
-   "room": "女性用カプセルルーム 禁煙(割引)",
-   "plan": "返金不可・オンライン決済プラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=160802&f_syu=f02_pax&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5916517"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188098&f_syu=menbasic&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6680143"
   },
   {
    "hotelNo": "183595",
@@ -113,20 +113,6 @@
    "plan": "【和室】完全個室を確保、横浜素泊まりプラン",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=49253&f_syu=washitu3&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=1147708"
-  },
-  {
-   "hotelNo": "167844",
-   "name": "global cabin横浜中華街(ドーミーインチェーン)",
-   "lat": 35.44212910409274,
-   "lng": 139.64532134569004,
-   "station": "",
-   "review_avg": 4.34,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167844/167844.jpg",
-   "price": 4270,
-   "room": "【男性専用】カプセル《上段》",
-   "plan": "【5%OFF】【楽天スーパーSALE】global cabin スマートステイプラン",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167844&f_syu=upcapsule&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6678490"
   },
   {
    "hotelNo": "179215",
@@ -185,6 +171,20 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=28778&f_syu=domi&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4168531"
   },
   {
+   "hotelNo": "167844",
+   "name": "global cabin横浜中華街(ドーミーインチェーン)",
+   "lat": 35.44212910409274,
+   "lng": 139.64532134569004,
+   "station": "",
+   "review_avg": 4.34,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/167844/167844.jpg",
+   "price": 4910,
+   "room": "【男性専用】カプセル《上段》",
+   "plan": "【5%OFF】【楽天スーパーSALE】global cabin スマートステイプラン",
+   "dorm": true,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167844&f_syu=upcapsule&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6678490"
+  },
+  {
    "hotelNo": "28604",
    "name": "スカイスパYOKOHAMA",
    "lat": 35.46455429,
@@ -197,6 +197,20 @@
    "plan": "7日前事前カード決済で割引!早割宿泊プラン",
    "dorm": true,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=28604&f_syu=6&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5910887"
+  },
+  {
+   "hotelNo": "182371",
+   "name": "ホテルリブマックス横浜スタジアム前",
+   "lat": 35.4421183,
+   "lng": 139.6436922,
+   "station": "石川町",
+   "review_avg": 4.07,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/182371/182371.jpg",
+   "price": 5100,
+   "room": "シングルルーム【喫煙】セミダブルベッド",
+   "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン☆【素泊り】",
+   "dorm": false,
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=182371&f_syu=sr-s&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740055"
   },
   {
    "hotelNo": "199071",
@@ -269,20 +283,6 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=16513&f_syu=s&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
   },
   {
-   "hotelNo": "108979",
-   "name": "ホテルリブマックスBUDGET横浜鶴見",
-   "lat": 35.50980345,
-   "lng": 139.679308,
-   "station": "鶴見",
-   "review_avg": 3.43,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/108979/108979.jpg",
-   "price": 5525,
-   "room": "セミダブルルーム【喫煙】",
-   "plan": "『リブ得』楽天最安値のスペシャルプラン【素泊まり】",
-   "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=108979&f_syu=s-b&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5741448"
-  },
-  {
    "hotelNo": "161013",
    "name": "ホテルリブマックス横浜元町駅前",
    "lat": 35.4428842161913,
@@ -353,18 +353,18 @@
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=67251&f_syu=kinen2&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=307557"
   },
   {
-   "hotelNo": "182371",
-   "name": "ホテルリブマックス横浜スタジアム前",
-   "lat": 35.4421183,
-   "lng": 139.6436922,
-   "station": "石川町",
-   "review_avg": 4.07,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/182371/182371.jpg",
+   "hotelNo": "108979",
+   "name": "ホテルリブマックスBUDGET横浜鶴見",
+   "lat": 35.50980345,
+   "lng": 139.679308,
+   "station": "鶴見",
+   "review_avg": 3.43,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/108979/108979.jpg",
    "price": 5950,
-   "room": "シングルルーム【喫煙】セミダブルベッド",
-   "plan": "【リブ得】《最大15%OFF》最安値のスペシャルプラン☆【素泊り】",
+   "room": "セミダブルルーム【喫煙】",
+   "plan": "『リブ得』楽天最安値のスペシャルプラン【素泊まり】",
    "dorm": false,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=182371&f_syu=sr-s&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5740055"
+   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=108979&f_syu=s-b&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5741448"
   },
   {
    "hotelNo": "171996",
@@ -393,20 +393,6 @@
    "plan": "【訳ありプラン】2027年1月12日(火)法定年次電気設備点検のため限定価格!!!",
    "dorm": false,
    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=239&f_syu=sgl-a-k&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6403509"
-  },
-  {
-   "hotelNo": "197789",
-   "name": "Retrospect Stay Yokohama",
-   "lat": 35.4441993,
-   "lng": 139.6444611,
-   "station": "元町・中華街",
-   "review_avg": 3.52,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/197789/197789.jpg",
-   "price": 6392,
-   "room": "2名部屋:ミニマム・コスパ重視/二段ベッド1台、デスク、椅子",
-   "plan": "【早割28日】宿泊日の28日前までの予約で20%OFFの早期割引プランでお得に泊まってください!",
-   "dorm": true,
-   "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=197789&f_syu=retro400&f_hi1=2027-01-11&f_hi2=2027-01-12&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6341498"
   }
  ]
 }
