@@ -80,6 +80,14 @@
 <h2 id="kyotsu">共通テストの試験場から探す</h2>
 <p>{% for d in hd.kyotsu.dates %}{{ jdate(d) }}{% if not loop.last %}・{% endif %}{% endfor %}の大学入学共通テストで、試験の前の夜（{{ jdate(hd.kyotsu.night, False) }}）に泊まる人向けに、{{ hd.kyotsu.prefs[0] }}から{{ hd.kyotsu.prefs[-1] }}まで{{ hd.kyotsu.count }}か所の試験場に近い宿の空室を毎朝調べています。受験票に書かれた試験場を選んでください。</p>
 <p><a class="btn btn-primary btn-block" href="/kyotsu-test/">共通テストの試験場に近いホテルを見る</a></p>
+{% for pf, xs in hd.kyotsu.by_pref %}
+<details class="month-list">
+  <summary>{{ pf }}の試験場<span class="count">{{ xs|length }}か所</span></summary>
+  <div class="people-links exam-links">
+  {% for x in xs %}<a class="btn btn-sign btn-small" href="{{ x.path }}">{{ x.name }}</a>{% endfor %}
+  </div>
+</details>
+{% endfor %}
 {% endif %}
 
 {% if hd.series_public or hd.series_trade %}

@@ -2131,7 +2131,10 @@ def main():
     DIST.mkdir()
     helpers["home"] = home_data([venue_context(v) for v in all_venues])
     helpers["home"]["kyotsu"] = {"count": len(all_exams), "prefs": list(dict.fromkeys(x["pref"] for x in all_exams)),
-                                 "dates": KYOTSU.get("dates", []), "night": exam_nights()[0].isoformat()} if all_exams else None
+                                 "dates": KYOTSU.get("dates", []), "night": exam_nights()[0].isoformat(),
+                                 # 県ごとの試験場へ直接のリンク（一覧の下のほうの県がGoogleに読まれていなかったため、12/18〜）
+                                 "by_pref": [(pf, [{"name": re.sub(r"の?試験場$", "", x["name"]), "path": exam_path(x)} for x in all_exams if x["pref"] == pf])
+                                             for pf in dict.fromkeys(x["pref"] for x in all_exams)]} if all_exams else None
     updated = f"{TODAY.year}年{TODAY.month}月{TODAY.day}日"
     uses_hotpepper = False
 

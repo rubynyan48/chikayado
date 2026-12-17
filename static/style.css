@@ -630,3 +630,6 @@ td .no { display: inline-grid; place-items: center; width: 22px; height: 22px; m
 .b2:active { transform: translateY(2px); box-shadow: none; }
 /* 人数別ページの夜ごとの最安値で、いちばん安い夜（11/28〜） */
 .t-nights tr.is-best th, .t-nights tr.is-best td { background: #fff6d6; font-weight: 700; }
+
+/* トップの共通テストの欄、県ごとの試験場（12/18〜） */
+.month-list .exam-links { margin: 0; padding: 12px; gap: 10px; }
