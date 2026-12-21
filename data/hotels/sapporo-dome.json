@@ -1,6 +1,6 @@
 {
  "venue": "sapporo-dome",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "hotels": [
   {
    "hotelNo": "186047",
@@ -52,7 +52,7 @@
    "address": "北海道札幌市豊平区月寒中央通11-2-5",
    "access": "福住駅より徒歩にて約1分",
    "station": "福住",
-   "min_charge": 4412,
+   "min_charge": 4297,
    "review_avg": null,
    "review_count": 1,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/173328/173328.jpg",
@@ -330,7 +330,7 @@
    "address": "北海道札幌市豊平区月寒中央通4-4-27 パークヒルズ月寒中央",
    "access": "月寒中央駅から徒歩で2分",
    "station": "月寒中央",
-   "min_charge": 4884,
+   "min_charge": 5403,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/199535/199535.jpg",
@@ -410,7 +410,7 @@
    "address": "北海道札幌市白石区本郷通7-南3-15 シティースカイコート203,303,306,312,406,408室",
    "access": "南郷7丁目駅から徒歩で2分",
    "station": "南郷7丁目",
-   "min_charge": 4234,
+   "min_charge": 5858,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/201244/201244.jpg",
@@ -758,7 +758,7 @@
     "service": 4.28,
     "location": 4,
     "room": 4.2,
-    "equipment": 4.13,
+    "equipment": 4.11,
     "bath": 4.05
    },
    "facilities": [
@@ -996,7 +996,7 @@
    "address": "北海道札幌市豊平区豊平5条1-2-19",
    "access": "地下鉄東豊線 学園前駅 4番出口より徒歩(800m)",
    "station": "学園前",
-   "min_charge": 4713,
+   "min_charge": 4450,
    "review_avg": null,
    "review_count": 3,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/177832/177832.jpg",
@@ -1039,7 +1039,7 @@
    "address": "北海道札幌市豊平区豊平5条1-2-20",
    "access": "豊水すすきの駅から徒歩で4分",
    "station": "豊水すすきの",
-   "min_charge": 13224,
+   "min_charge": 12064,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/199827/199827.jpg",
@@ -1081,7 +1081,7 @@
    "address": "北海道札幌市豊平区豊平5条1-2-18",
    "access": "地下鉄東豊線 学園前駅 4番出口より徒歩(800m)",
    "station": "学園前",
-   "min_charge": 3440,
+   "min_charge": 3808,
    "review_avg": 3.75,
    "review_count": 12,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/177827/177827.jpg",
@@ -1136,7 +1136,7 @@
     "service": 4.05,
     "location": 4.1,
     "room": 4.1,
-    "equipment": 4.02,
+    "equipment": 4.01,
     "bath": 3.96
    },
    "facilities": [
@@ -1200,7 +1200,7 @@
    "address": "北海道札幌市豊平区豊平3条2丁目1-45",
    "access": "新千歳空港よりお車にて50分",
    "station": "菊水",
-   "min_charge": 24883,
+   "min_charge": 23522,
    "review_avg": null,
    "review_count": 3,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/181369/181369.jpg",
@@ -1488,7 +1488,7 @@
     "service": 4.32,
     "location": 3.92,
     "room": 4.08,
-    "equipment": 4.09,
+    "equipment": 4.13,
     "bath": 4.14
    },
    "facilities": [
@@ -1643,6 +1643,46 @@
    "kinen_room": true
   },
   {
+   "hotelNo": "185234",
+   "name": "KIYAZA River 札幌/民泊",
+   "distance_m": 5683,
+   "lat": 43.0573069,
+   "lng": 141.3701645,
+   "address": "北海道札幌市白石区菊水1条1-3-21 グランカトレア菊水",
+   "access": "菊水駅から徒歩で約1分",
+   "station": "菊水",
+   "min_charge": 4930,
+   "review_avg": null,
+   "review_count": 2,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/185234/185234.jpg",
+   "info_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/dQ4dX/?f_no=185234",
+   "plan_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/cHNRi/?f_no=185234&f_flg=PLAN",
+   "special": "",
+   "ratings": {},
+   "facilities": [
+    "キッチン/調理器具/食器/洗濯機/電子レンジ",
+    "※部屋によって設備が変わる場合がございます。あらかじめ宿泊施設へご確認ください。"
+   ],
+   "room_facilities": [
+    "テレビ",
+    "インターネット接続(無線LAN形式)",
+    "冷蔵庫",
+    "ドライヤー",
+    "石鹸(固形)",
+    "シャンプー",
+    "ハミガキセット"
+   ],
+   "bath_type": "",
+   "checkin": "15:00",
+   "checkout": "10:00",
+   "last_checkin": "23:00",
+   "rooms": 1,
+   "smoking": "",
+   "daiyoku": false,
+   "onsen": false,
+   "kinen_room": true
+  },
+  {
    "hotelNo": "15285",
    "name": "ホテルノースシティ",
    "distance_m": 5703,
@@ -1662,7 +1702,7 @@
     "service": 4.12,
     "location": 4,
     "room": 4.07,
-    "equipment": 3.99,
+    "equipment": 4,
     "bath": 3.98
    },
    "facilities": [
@@ -1929,7 +1969,7 @@
    "address": "北海道札幌市中央区南9条西2",
    "access": "中島公園駅徒歩2分(1番出口)!新千歳空港バス停徒歩1分!すすきの徒歩圏内!札幌駅はタクシーで約10分(1000円程度)",
    "station": "中島公園",
-   "min_charge": 3780,
+   "min_charge": 3680,
    "review_avg": 4.26,
    "review_count": 5289,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/5903/5903.jpg",
@@ -1940,7 +1980,7 @@
     "service": 4.21,
     "location": 4.26,
     "room": 4.24,
-    "equipment": 4.22,
+    "equipment": 4.23,
     "bath": 4.35
    },
    "facilities": [
@@ -2217,7 +2257,7 @@
    "address": "北海道札幌市中央区南7条西1丁目13-7",
    "access": "地下鉄「豊水すすきの駅」より徒歩約3分 地下鉄「中島公園駅」より徒歩約7分 ZEPPSAPPOROまで徒歩約8分",
    "station": "豊水すすきの",
-   "min_charge": 5400,
+   "min_charge": 5100,
    "review_avg": 4.19,
    "review_count": 461,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/187612/187612.jpg",
@@ -2228,7 +2268,7 @@
     "service": 4.22,
     "location": 3.97,
     "room": 4.25,
-    "equipment": 4.15,
+    "equipment": 4.16,
     "bath": 4.06
    },
    "facilities": [
@@ -2458,7 +2498,7 @@
     "service": 3.04,
     "location": 3.45,
     "room": 3.09,
-    "equipment": 2.97,
+    "equipment": 3.02,
     "bath": 2.99
    },
    "facilities": [
@@ -2574,7 +2614,7 @@
     "service": 4.53,
     "location": 4.39,
     "room": 4.53,
-    "equipment": 4.5,
+    "equipment": 4.49,
     "bath": 4.46
    },
    "facilities": [
@@ -2648,7 +2688,7 @@
     "service": 4.04,
     "location": 4.25,
     "room": 4.29,
-    "equipment": 4.07,
+    "equipment": 4.1,
     "bath": 4
    },
    "facilities": [],
@@ -2681,7 +2721,7 @@
    "address": "北海道札幌市中央区南10条西6丁目4-7 TOMA HOUSE",
    "access": "中島公園通駅より徒歩で1分",
    "station": "中島公園",
-   "min_charge": 4804,
+   "min_charge": 4025,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/203819/203819.jpg",
@@ -2785,7 +2825,7 @@
     "service": 4.44,
     "location": 4.42,
     "room": 4.34,
-    "equipment": 4.24,
+    "equipment": 4.25,
     "bath": 4.2
    },
    "facilities": [
@@ -2905,7 +2945,7 @@
     "service": 4.18,
     "location": 4.16,
     "room": 4.22,
-    "equipment": 4.12,
+    "equipment": 4.13,
     "bath": 3.99
    },
    "facilities": [
@@ -3091,7 +3131,7 @@
    "address": "北海道札幌市中央区南九条西4-3-1 AMSタワー",
    "access": "中島公園駅から徒歩で約3分",
    "station": "中島公園",
-   "min_charge": 6297,
+   "min_charge": 6710,
    "review_avg": null,
    "review_count": 1,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/175600/175600.jpg",
@@ -3171,7 +3211,7 @@
    "address": "北海道札幌市中央区南9条西4-3-1 AMSタワー中島505号室",
    "access": "中島公園駅から徒歩で約3分",
    "station": "中島公園",
-   "min_charge": 6834,
+   "min_charge": 7288,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/176085/176085.jpg",
@@ -3461,7 +3501,7 @@
     "service": 4.04,
     "location": 4.02,
     "room": 4.16,
-    "equipment": 4.15,
+    "equipment": 4.17,
     "bath": 4.07
    },
    "facilities": [
@@ -3601,7 +3641,7 @@
     "service": 4.25,
     "location": 4.19,
     "room": 4.24,
-    "equipment": 4.22,
+    "equipment": 4.21,
     "bath": 4.24
    },
    "facilities": [
@@ -3833,7 +3873,7 @@
     "service": 4.42,
     "location": 4.34,
     "room": 4.51,
-    "equipment": 4.44,
+    "equipment": 4.43,
     "bath": 4.41
    },
    "facilities": [
@@ -3938,7 +3978,7 @@
    "address": "北海道札幌市中央区南6条東2-1-1",
    "access": "札幌市営地下鉄東豊線「豊水すすきの駅」6番出口より徒歩約4分",
    "station": "豊水すすきの",
-   "min_charge": 6350,
+   "min_charge": 6200,
    "review_avg": 4.4,
    "review_count": 342,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/193427/193427.jpg",
@@ -3949,7 +3989,7 @@
     "service": 4.36,
     "location": 4.16,
     "room": 4.45,
-    "equipment": 4.36,
+    "equipment": 4.37,
     "bath": 4.43
    },
    "facilities": [
@@ -4029,58 +4069,6 @@
    "checkout": "11:00",
    "last_checkin": "23:00",
    "rooms": 1,
-   "smoking": "",
-   "daiyoku": false,
-   "onsen": false,
-   "kinen_room": true
-  },
-  {
-   "hotelNo": "181798",
-   "name": "plat hostel keikyu sapporo sky",
-   "distance_m": 5950,
-   "lat": 43.05244745831732,
-   "lng": 141.35723596137694,
-   "address": "北海道札幌市中央区南7条西2丁目2-14",
-   "access": "市営地下鉄東豊線「豊水すすきの駅」より徒歩5分",
-   "station": "豊水すすきの",
-   "min_charge": 3340,
-   "review_avg": 3.74,
-   "review_count": 79,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/181798/181798.jpg",
-   "info_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/dQ4dX/?f_no=181798",
-   "plan_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/cHNRi/?f_no=181798&f_flg=PLAN",
-   "special": "Zepp sapporoから徒歩7分!ライブの前後泊や札幌観光におすすめ!",
-   "ratings": {
-    "service": 3.86,
-    "location": 3.71,
-    "room": 3.74,
-    "equipment": 3.51,
-    "bath": 3.45
-   },
-   "facilities": [
-    "ラウンジ",
-    "禁煙ルーム",
-    "コインランドリー(有料)",
-    "ミニキッチン"
-   ],
-   "room_facilities": [
-    "インターネット接続(無線LAN形式)",
-    "冷蔵庫(一部)",
-    "ズボンプレッサー(貸出)",
-    "電気スタンド",
-    "加湿器",
-    "洗浄機付トイレ",
-    "ボディーソープ",
-    "シャンプー",
-    "コンディショナー",
-    "バスタオル",
-    "スリッパ"
-   ],
-   "bath_type": "",
-   "checkin": "16:00",
-   "checkout": "10:00",
-   "last_checkin": "22:30",
-   "rooms": 70,
    "smoking": "",
    "daiyoku": false,
    "onsen": false,
