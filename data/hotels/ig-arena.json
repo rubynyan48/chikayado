@@ -1,6 +1,6 @@
 {
  "venue": "ig-arena",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "hotels": [
   {
    "hotelNo": "190926",
@@ -284,7 +284,7 @@
    "address": "愛知県名古屋市北区清水1-22-23AsobiStay清水",
    "access": "庄内通駅から徒歩で6分",
    "station": "庄内通",
-   "min_charge": 14874,
+   "min_charge": 14847,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/200373/200373.jpg",
@@ -337,7 +337,7 @@
     "location": 4.23,
     "room": 4.15,
     "equipment": 3.96,
-    "bath": 3.91
+    "bath": 3.89
    },
    "facilities": [
     "ズボンプレッサー貸出無料(台数制限あり)",
@@ -564,7 +564,7 @@
    "address": "愛知県名古屋市西区児玉1-11-20",
    "access": "浄心駅から徒歩で3分",
    "station": "浄心",
-   "min_charge": 14537,
+   "min_charge": 14617,
    "review_avg": null,
    "review_count": null,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/200445/200445.jpg",
@@ -694,7 +694,7 @@
     "location": 4.13,
     "room": 4.27,
     "equipment": 4.22,
-    "bath": 4.18
+    "bath": 4.17
    },
    "facilities": [
     "【貸出アイテム】剃刀、ヘアブラシ",
@@ -1015,7 +1015,7 @@
     "location": 4.22,
     "room": 4.24,
     "equipment": 4.15,
-    "bath": 4.14
+    "bath": 4.13
    },
    "facilities": [
     "レストラン",
@@ -1082,7 +1082,7 @@
     "location": 3.89,
     "room": 3.91,
     "equipment": 3.84,
-    "bath": 3.82
+    "bath": 3.8
    },
    "facilities": [
     "全室電子レンジ&加湿機能付き空気清浄機完備♪",
@@ -1192,7 +1192,7 @@
     "location": 3.65,
     "room": 3.45,
     "equipment": 3.37,
-    "bath": 3.45
+    "bath": 3.46
    },
    "facilities": [
     "全室バストイレ・全室冷暖房・テレビ・空の冷蔵庫",
@@ -1228,40 +1228,11 @@
    "kinen_room": true
   },
   {
-   "hotelNo": "202296",
-   "name": "マンガアートホテル名古屋丸の内",
-   "distance_m": 1818,
-   "lat": 35.1747232,
-   "lng": 136.8960665,
-   "address": "愛知県名古屋市中区丸の内1-9-5",
-   "access": "丸の内駅より徒歩1分",
-   "station": "丸の内",
-   "min_charge": 24322,
-   "review_avg": null,
-   "review_count": 2,
-   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202296/202296.jpg",
-   "info_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/dQ4dX/?f_no=202296",
-   "plan_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/cHNRi/?f_no=202296&f_flg=PLAN",
-   "special": "全室キッチン付きアパートメントタイプ。 最大8名までご宿泊可能なお部屋です。",
-   "ratings": {},
-   "facilities": [],
-   "room_facilities": [],
-   "bath_type": "",
-   "checkin": "16:00",
-   "checkout": "11:00",
-   "last_checkin": "24:00",
-   "rooms": 25,
-   "smoking": "",
-   "daiyoku": false,
-   "onsen": false,
-   "kinen_room": true
-  },
-  {
    "hotelNo": "202420",
    "name": "FAV LUX 名古屋丸の内",
-   "distance_m": 1825,
-   "lat": 35.17432429999999,
-   "lng": 136.8971622,
+   "distance_m": 1797,
+   "lat": 35.17438682385314,
+   "lng": 136.89795543579987,
    "address": "愛知県名古屋市中区丸の内2-16-15",
    "access": "丸の内駅(愛知県)より徒歩で約2分, JR「名古屋駅」より車7分",
    "station": "丸の内",
@@ -1308,6 +1279,35 @@
    "checkout": "10:00",
    "last_checkin": "22:00",
    "rooms": 59,
+   "smoking": "",
+   "daiyoku": false,
+   "onsen": false,
+   "kinen_room": true
+  },
+  {
+   "hotelNo": "202296",
+   "name": "マンガアートホテル名古屋丸の内",
+   "distance_m": 1818,
+   "lat": 35.1747232,
+   "lng": 136.8960665,
+   "address": "愛知県名古屋市中区丸の内1-9-5",
+   "access": "丸の内駅より徒歩1分",
+   "station": "丸の内",
+   "min_charge": 23100,
+   "review_avg": null,
+   "review_count": 2,
+   "image": "https://img.travel.rakuten.co.jp/share/HOTEL/202296/202296.jpg",
+   "info_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/dQ4dX/?f_no=202296",
+   "plan_url": "https://img.travel.rakuten.co.jp/image/tr/api/hs/cHNRi/?f_no=202296&f_flg=PLAN",
+   "special": "全室キッチン付きアパートメントタイプ。 最大8名までご宿泊可能なお部屋です。",
+   "ratings": {},
+   "facilities": [],
+   "room_facilities": [],
+   "bath_type": "",
+   "checkin": "16:00",
+   "checkout": "11:00",
+   "last_checkin": "24:00",
+   "rooms": 25,
    "smoking": "",
    "daiyoku": false,
    "onsen": false,
@@ -1396,7 +1396,7 @@
    "address": "愛知県名古屋市西区那古野1-6-13",
    "access": "名古屋駅より徒歩にて約15分。地下鉄鶴舞線 丸の内駅より徒歩7分。地下鉄桜通線 国際センターより徒歩7分。",
    "station": "名古屋",
-   "min_charge": 3360,
+   "min_charge": 3527,
    "review_avg": 4.22,
    "review_count": 48,
    "image": "https://img.travel.rakuten.co.jp/share/HOTEL/180163/180163.jpg",
@@ -1408,7 +1408,7 @@
     "location": 4.19,
     "room": 4.12,
     "equipment": 4.26,
-    "bath": 3.95
+    "bath": 4
    },
    "facilities": [
     "※設備・備品について※全て共有ラウンジ、キッチン、シャワールームにあり。",
@@ -1460,7 +1460,7 @@
     "location": 4.23,
     "room": 4.31,
     "equipment": 4.28,
-    "bath": 4.18
+    "bath": 4.16
    },
    "facilities": [
     "アメニティバー(1階ロビー):お好きなアメニティをお選びいただき、お部屋にお持ちください。",
@@ -1513,7 +1513,7 @@
     "location": 4.03,
     "room": 3.99,
     "equipment": 3.94,
-    "bath": 3.93
+    "bath": 3.89
    },
    "facilities": [
     "・パジャマは客室には置いておりませんので、ご必要なお客様は1階のクローゼットよりお持ちくださいませ。",
@@ -1576,7 +1576,7 @@
     "location": 4.05,
     "room": 4.06,
     "equipment": 4.09,
-    "bath": 4.15
+    "bath": 4.16
    },
    "facilities": [
     "VODアパルームシアター(無料で200タイトル以上見放題)",
@@ -1648,7 +1648,7 @@
     "location": 4.07,
     "room": 4.27,
     "equipment": 4.14,
-    "bath": 4.26
+    "bath": 4.25
    },
    "facilities": [
     "全室保冷庫完備(冷蔵庫ではございません)",
@@ -1785,7 +1785,7 @@
     "location": 4.1,
     "room": 4.19,
     "equipment": 4.12,
-    "bath": 4.03
+    "bath": 4.02
    },
    "facilities": [
     "スリッパやコーヒーセットなど、さらなる便利なアメニティはロビーアメニティバーよりお持ちください。",
@@ -1843,7 +1843,7 @@
     "location": 3.91,
     "room": 4.02,
     "equipment": 3.92,
-    "bath": 3.88
+    "bath": 3.86
    },
    "facilities": [
     "ロビー無線LANサービス",
@@ -2029,7 +2029,7 @@
     "location": 3.91,
     "room": 4.01,
     "equipment": 3.96,
-    "bath": 3.84
+    "bath": 3.85
    },
    "facilities": [
     "レストラン",
