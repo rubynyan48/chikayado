@@ -7,7 +7,7 @@ api = f"https://www.googleapis.com/webmasters/v3/sites/{quote(SITE_URL, safe='')
 out = {}
 for name, dims in (("date", ["date"]), ("date_page", ["date", "page"]), ("date_query", ["date", "query"]), ("date_device", ["date", "device"]), ("date_country", ["date", "country"])):
     for state in ("final", "all"):
-        body = {"startDate": "2026-11-18", "endDate": "2026-11-29", "dimensions": dims, "rowLimit": 25000, "dataState": state}
+        body = {"startDate": "2026-12-01", "endDate": "2026-12-22", "dimensions": dims, "rowLimit": 25000, "dataState": state}
         r = s.post(api, json=body, timeout=60)
         out[f"{name}_{state}"] = r.json().get("rows", []) if r.ok else {"error": r.status_code, "text": r.text[:300]}
         print(name, state, len(out[f"{name}_{state}"]) if isinstance(out[f"{name}_{state}"], list) else out[f"{name}_{state}"])
