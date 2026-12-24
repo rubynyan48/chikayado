@@ -3,6 +3,7 @@ name: サイト更新
 on:
   schedule:
     - cron: "17 15 * * *"   # 毎日 日本時間0:17（GitHubの予定実行は5時間ほど遅れて始まるため、朝のうちに終わるよう早めた。11/21〜）
+    - cron: "47 17 * * *"   # 日本時間2:47の予備（12/8〜16は1回目が13〜21時まで遅れたため。先に始まったほうだけが更新し、その日の分が済んでいればもう1回は何もしない。12/23〜）
   workflow_dispatch:         # 手動実行
     inputs:
       scope:
@@ -40,7 +41,27 @@ env:
   SCOPE: ${{ github.event.inputs.scope || 'all' }}
 
 jobs:
+  # 予定の実行のとき、今日の「データ更新」がもう入っていれば、取り直しをしない
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.done.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+      - id: done
+        run: |
+          today=$(TZ=Asia/Tokyo date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && git log -30 --format=%s | grep -q "^データ更新 $today"; then
+            echo "今日（$today）の更新は済んでいるので何もしません"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     defaults:
