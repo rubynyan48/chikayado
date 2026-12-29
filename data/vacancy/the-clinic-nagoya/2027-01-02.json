@@ -21,8 +21,8 @@
     "total": 4990,
     "per_person": 4990,
     "plan": "【日・祝・月】得々限定プラン ■素泊り■ 【現金特価・期間限定・Web予約限定】",
-    "room": "シングルA喫煙室",
-    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=7519&f_syu=sa&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3325102"
+    "room": "シングルA禁煙室",
+    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=7519&f_syu=sa_k&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=3325102"
    },
    "74610": {
     "total": 5000,
@@ -164,6 +164,13 @@
     "room": "□禁煙室□シングルルーム 140cm幅ベッド1台",
     "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=167504&f_syu=s1k&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5864033"
    },
+   "601": {
+    "total": 6800,
+    "per_person": 6800,
+    "plan": "【返金不可割引】【素泊まり】予定が決まっている方におすすめ!急な出張やおでかけにも!予約は3日前まで",
+    "room": "【禁煙】シングル",
+    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=601&f_syu=sak&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4742996"
+   },
    "67307": {
     "total": 6900,
     "per_person": 6900,
@@ -232,13 +239,6 @@
     "plan": "【新春SALE】【素泊まりプラン】室数限定・宿泊のみ・ハッピーアワー・Wi-Fi完備",
     "room": "プレミアムシングルルーム【喫煙】",
     "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=162756&f_syu=s&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6699093"
-   },
-   "601": {
-    "total": 7650,
-    "per_person": 7650,
-    "plan": "【返金不可割引】【素泊まり】予定が決まっている方におすすめ!急な出張やおでかけにも!予約は3日前まで",
-    "room": "【禁煙】シングル",
-    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=601&f_syu=sak&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4742996"
    },
    "55447": {
     "total": 7672,
@@ -384,8 +384,8 @@
     "total": 9680,
     "per_person": 9680,
     "plan": "【スタンダードステイ】自由に楽しむ名古屋旅♪カフェスタイル朝食無料",
-    "room": "【禁煙】スタンダードシングル",
-    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199084&f_syu=stds&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6476623"
+    "room": "【禁煙】お部屋タイプおまかせ",
+    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=199084&f_syu=free&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=6476623"
    },
    "142606": {
     "total": 9800,
@@ -536,6 +536,13 @@
     "room": "■喫煙■ シングル(1〜2名)",
     "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=67307&f_syu=sims&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=2&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4870402"
    },
+   "601": {
+    "total": 8500,
+    "per_person": 4250,
+    "plan": "【返金不可割引】【素泊まり】予定が決まっている方におすすめ!急な出張やおでかけにも!予約は3日前まで",
+    "room": "【禁煙】ダブル",
+    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=601&f_syu=sdk&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=2&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4742996"
+   },
    "161223": {
     "total": 8600,
     "per_person": 4300,
@@ -626,13 +633,6 @@
     "plan": "",
     "room": "2021年オープン★丸の内駅から1分!バスタブ完備★ツイン",
     "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=188304&f_syu=t2&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=2&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0"
-   },
-   "601": {
-    "total": 9350,
-    "per_person": 4675,
-    "plan": "【返金不可割引】【素泊まり】予定が決まっている方におすすめ!急な出張やおでかけにも!予約は3日前まで",
-    "room": "【禁煙】ダブル",
-    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=601&f_syu=sdk&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=2&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=4742996"
    },
    "55447": {
     "total": 9718,
@@ -742,8 +742,8 @@
     "total": 11050,
     "per_person": 5525,
     "plan": "『リブ得』楽天最安値のスペシャルプラン【素泊まり】",
-    "room": "禁煙☆セミダブルルーム☆【ベッド幅120×195】",
-    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164656&f_syu=sn&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=2&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5741606"
+    "room": "喫煙★セミダブルルーム★【ベッド幅120×195】",
+    "reserve_url": "https://img.travel.rakuten.co.jp/image/tr/api/re/IdsCY/?f_no=164656&f_syu=s&f_hi1=2027-01-02&f_hi2=2027-01-03&f_heya_su=1&f_otona_su=2&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_camp_id=5741606"
    },
    "165806": {
     "total": 11100,
