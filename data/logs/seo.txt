@@ -1,40 +1,80 @@
-SEO取得 2026-12-29 13:56:52
+SEO取得 2026-12-30 12:43:57
 サービスアカウント chikayado-seo@chikayado.iam.gserviceaccount.com で接続します
-search_pages: 541行
-search_queries: 570行
+search_pages: 504行
+search_queries: 522行
 search_daily: 28行
-サイトマップのURL 967件のうち、未調査4件と未登録を優先して調べます
-  50/967件を調べました（62秒）
-  100/967件を調べました（124秒）
-  150/967件を調べました（186秒）
-  200/967件を調べました（249秒）
-  250/967件を調べました（314秒）
-  300/967件を調べました（377秒）
-  350/967件を調べました（440秒）
-  400/967件を調べました（503秒）
-  450/967件を調べました（565秒）
-  500/967件を調べました（628秒）
-  550/967件を調べました（690秒）
-  600/967件を調べました（753秒）
-  650/967件を調べました（815秒）
-  700/967件を調べました（878秒）
-  750/967件を調べました（940秒）
-  800/967件を調べました（1003秒）
-  850/967件を調べました（1065秒）
-  900/967件を調べました（1127秒）
-  950/967件を調べました（1189秒）
-時間がかかりすぎたので 960件で止めます（残りは次回）
-インデックス状況の内訳
-  送信して登録されました: 884件
-  検出 - インデックス未登録: 62件
-  URL が Google に認識されていません: 13件
-  HTTP 500 {
-  "error": {
-    "code": 500,: 5件
-  代替ページ（適切な canonical タグあり）: 3件
-GA4: 406ページ
-申請リスト 607件（登録済みだが検索に出ていない 525件）
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='xn--u8j0b149r.jp', port=443) at 0x7f9d678f0dd0>, 'Connection to xn--u8j0b149r.jp timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='xn--u8j0b149r.jp', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--u8j0b149r.jp', port=443) at 0x7f9d678f0dd0>, 'Connection to xn--u8j0b149r.jp timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/chikayado/chikayado/scripts/seo_report.py", line 159, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/chikayado/chikayado/scripts/seo_report.py", line 120, in main
+    urls = sitemap_urls()
+           ^^^^^^^^^^^^^^
+  File "/home/runner/work/chikayado/chikayado/scripts/seo_report.py", line 41, in sitemap_urls
+    xml = requests.get(SITE_URL + "sitemap.xml", timeout=30).content.decode("utf-8")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='xn--u8j0b149r.jp', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--u8j0b149r.jp', port=443) at 0x7f9d678f0dd0>, 'Connection to xn--u8j0b149r.jp timed out. (connect timeout=30)'))
+申請リスト 626件（登録済みだが検索に出ていない 545件）
 ここ数日で予約が入る時期に入ったイベント 1件（ライブの会場は150日前、ほかは60日前）
 サービスアカウント chikayado-seo@chikayado.iam.gserviceaccount.com で接続します
-{"path": "https://xn--u8j0b149r.jp/feed.xml", "type": "rssFeed", "isPending": false, "lastSubmitted": "2026-10-28T14:31:53.990Z", "lastDownloaded": "2026-12-25T03:10:05.021Z", "errors": "0", "warnings": "0", "contents": [{"type": "web", "submitted": "101", "indexed": "0"}]}
+{"path": "https://xn--u8j0b149r.jp/feed.xml", "type": "rssFeed", "isPending": false, "lastSubmitted": "2026-10-28T14:31:53.990Z", "lastDownloaded": "2026-12-30T01:46:58.630Z", "errors": "0", "warnings": "0", "contents": [{"type": "web", "submitted": "101", "indexed": "0"}]}
 {"path": "https://xn--u8j0b149r.jp/sitemap.xml", "type": "sitemap", "isPending": false, "lastSubmitted": "2026-10-24T15:24:07.980Z", "lastDownloaded": "2026-12-29T02:30:10.022Z", "errors": "0", "warnings": "0", "contents": [{"type": "web", "submitted": "966", "indexed": "0"}]}
