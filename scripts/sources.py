@@ -533,6 +533,7 @@ def eventernote(venue):
             if venue.get("strip_day"):
                 # 「DAY1」「2日目」「千葉公演 DAY2」のような日ごとの名前をそろえて、続く日を1つの公演にまとめる
                 name = re.sub(r"(?i)[\s　]*(?:[^\s　]+公演[\s　]*)?(?:day[\s.]*\d+|\d+日目)[\s　]*$", "", clean(name))
+                name = re.sub(r"[\s　]*【[^】]{1,6}】[\s　]*\d{1,2}/\d{1,2}$", "", name)  # 「【広島】7/24」のような会場と日付の尻尾
             items.append(event(name, date(*map(int, d.groups())).isoformat(),
                                hours=hours[1].get_text(" ") if len(hours) > 1 else "",
                                url="https://www.eventernote.com" + a["href"]))
