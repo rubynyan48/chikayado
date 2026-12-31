@@ -49,6 +49,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main        # 予定の時刻のコミットではなく、いまのmainを見る（1回目の最中に2回目が予約されると、古いコミットを見て二重に更新していた。12/29・30）
           fetch-depth: 30
       - id: done
         run: |
