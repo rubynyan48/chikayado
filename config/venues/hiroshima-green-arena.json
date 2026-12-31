@@ -11,21 +11,30 @@
     {
       "name": "県庁前駅",
       "line": "アストラムライン",
-      "walk_min": 5
+      "walk_min": 5,
+      "lat": 34.396863,
+      "lng": 132.458231
     },
     {
       "name": "紙屋町西",
       "line": "広島電鉄",
-      "walk_min": 7
+      "walk_min": 7,
+      "lat": 34.395455,
+      "lng": 132.456965
     },
     {
       "name": "紙屋町東",
       "line": "広島電鉄",
-      "walk_min": 8
+      "walk_min": 8,
+      "lat": 34.395101,
+      "lng": 132.458167
     }
   ],
   "schedule_url": "https://h-jigyoudan.or.jp/sports-center/center-events/",
   "order": 39,
   "max_hotels": 40,
-  "hero_photos": {}
+  "hero_photos": {},
+  "lat": 34.399746,
+  "lng": 132.456482,
+  "eventernote_id": 1359
 }
