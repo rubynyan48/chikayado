@@ -533,6 +533,7 @@ def eventernote(venue):
             if venue.get("strip_day"):
                 # 「DAY1」「2日目」「千葉公演 DAY2」のような日ごとの名前をそろえて、続く日を1つの公演にまとめる
                 name = re.sub(r"(?i)[\s　]*(?:[^\s　]+公演[\s　]*)?(?:day[\s.]*\d+|\d+日目)[\s　]*$", "", clean(name))
+                name = re.sub(r"[\s　]*【[^】]{1,6}】[\s　]*\d{1,2}/\d{1,2}$", "", name)  # 「【広島】7/24」のような会場と日付の尻尾
             items.append(event(name, date(*map(int, d.groups())).isoformat(),
                                hours=hours[1].get_text(" ") if len(hours) > 1 else "",
                                url="https://www.eventernote.com" + a["href"]))
@@ -1229,8 +1230,79 @@ def tokyo_taiikukan(venue):
     return unique(items)
 
 
+# ---- 広島グリーンアリーナ（広島県立総合体育館の大アリーナ、1/1〜） -------------------
+def hiroshima_green_parse(text, today=None):
+    """月ごとの行事案内（PDF）を文字にしたものから、大アリーナの催しを取る。
+    1行は「日 曜 行事名 [9日～10日]  主催者  電話  利用施設  備考」。日と曜は、その日の1件目にだけ付く。
+    載せるのは、備考に○の付く催し（入場できる公演・大会）と、全国・全日本・全関西などの大会。練習・点検・教室は外す。"""
+    today = today or date.today()
+    text = unicodedata.normalize("NFKC", text)
+    m = re.search(r"令和\s*(\d+)\s*年\s*(\d+)\s*月\s*行事案内", text)
+    if not m:
+        return []
+    y, mo = 2018 + int(m.group(1)), int(m.group(2))
+    out, day = [], None
+    for line in text.splitlines():
+        d = re.match(r"\s*(\d{1,2})\s+[月火水木金土日](\s|$)", line)
+        if d:
+            day = int(d.group(1))
+            line = line[d.end():]
+        cols = [c for c in re.split(r"\s{2,}", line.strip()) if c]
+        if day is None or len(cols) < 2:
+            continue
+        public = cols[-1] in ("○", "〇", "O")
+        if public:
+            cols = cols[:-1]
+        if not re.fullmatch(r"大(・小)?", cols[-1]):
+            continue
+        name = cols[0]
+        r = re.search(r"\[(\d{1,2})日(?:[～~-](\d{1,2})日)?\]", name)
+        d1, d2 = (int(r.group(1)), int(r.group(2) or r.group(1))) if r else (day, day)
+        name = clean(re.sub(r"\[\d{1,2}日(?:[～~-]\d{1,2}日)?\]|【[^】]*振替[^】]*】", "", name).lstrip("☆"))
+        if not name or re.search(r"練習|点検|教室|HOME\s*GAME|B\.LEAGUE.*ｼｰｽﾞﾝ|B\.LEAGUE.*シーズン", name):
+            continue
+        if not (public or re.search(r"全国|全日本|全関西|西日本|中国地区|中国大会", name)):
+            continue
+        try:
+            start, end = date(y, mo, d1), date(y, mo, d2)
+        except ValueError:
+            continue
+        organizer = cols[1] if len(cols) > 2 and not re.fullmatch(r"[\d-]+", cols[1]) else ""
+        out.append(event(name, start.isoformat(), end.isoformat(), organizer=organizer))
+    return [e for e in out if e["end"] >= today.isoformat()]
+
+
+def hiroshima_green(venue):
+    """公式の行事案内は今月と来月の2か月分（center-month1・2 がその月のPDFへ転送される）。先の公演はイベンターノートで補う。"""
+    import io
+    from difflib import SequenceMatcher
+    from pypdf import PdfReader
+    items, got = [], 0
+    for n in (1, 2):
+        res = requests.get(f"https://h-jigyoudan.or.jp/center/center-month{n}/", headers={"User-Agent": UA}, timeout=40)
+        if not res.ok or not res.content.startswith(b"%PDF"):
+            continue
+        got += 1
+        text = "\n".join(pg.extract_text(extraction_mode="layout") or "" for pg in PdfReader(io.BytesIO(res.content)).pages)
+        items += hiroshima_green_parse(text)
+        time.sleep(1.5)
+    if not got:
+        raise RuntimeError("行事案内のPDFが開けません")
+    items = join_days(unique(items))
+    if venue.get("eventernote_id"):
+        try:
+            extra = eventernote(venue)
+        except Exception as exc:
+            print(f"{venue['name']}: イベンターノートの取得に失敗 {exc}")
+            extra = []
+        for e in extra:
+            if not any(o["start"] <= e["start"] <= o["end"] and SequenceMatcher(None, o["name"], e["name"]).ratio() > 0.3 for o in items):
+                items.append(e)
+    return unique(items)
+
+
 SOURCES = {"manual": lambda venue: [],  # 日程は config/manual_events.json に手で足す（コスプレイベントの街の会場、11/16〜）
-           "ig_arena": ig_arena, "kobe_world": kobe_world, "kuroko_hall": kuroko_hall, "tokyo_taiikukan": tokyo_taiikukan, "sekisui": sekisui,
+           "ig_arena": ig_arena, "kobe_world": kobe_world, "kuroko_hall": kuroko_hall, "tokyo_taiikukan": tokyo_taiikukan, "hiroshima_green": hiroshima_green, "sekisui": sekisui,
            "keio_arena": keio_arena, "aichi_sky_expo": aichi_sky_expo, "belluna_dome": belluna_dome,
     "sapporo_dome": sapporo_dome,
     "marine_messe": marine_messe,
