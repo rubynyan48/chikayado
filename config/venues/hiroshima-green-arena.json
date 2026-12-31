@@ -1,0 +1,31 @@
+{
+  "slug": "hiroshima-green-arena",
+  "name": "広島グリーンアリーナ",
+  "formal_name": "広島県立総合体育館 大アリーナ",
+  "address": "広島県広島市中区基町4-1",
+  "search_radius_km": 1.5,
+  "source": "hiroshima_green",
+  "kind": "arena",
+  "area_label": "紙屋町・基町",
+  "stations": [
+    {
+      "name": "県庁前駅",
+      "line": "アストラムライン",
+      "walk_min": 5
+    },
+    {
+      "name": "紙屋町西",
+      "line": "広島電鉄",
+      "walk_min": 7
+    },
+    {
+      "name": "紙屋町東",
+      "line": "広島電鉄",
+      "walk_min": 8
+    }
+  ],
+  "schedule_url": "https://h-jigyoudan.or.jp/sports-center/center-events/",
+  "order": 39,
+  "max_hotels": 40,
+  "hero_photos": {}
+}
